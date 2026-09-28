@@ -1,0 +1,40 @@
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:1[m[K:
+[01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:[m[K In member function ‘[01m[Kvoid ServiceServerCpp::callbackAddTwoInts(std::shared_ptr<example_interfaces::srv::AddTwoInts_Request_<std::allocator<void> > >, std::shared_ptr<example_interfaces::srv::AddTwoInts_Response_<std::allocator<void> > >)[m[K’:
+[01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:27:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kint[m[K’
+   19 |                          ([01;31m[Kint[m[K) response->sum);
+      |                           [01;31m[K^~~[m[K
+[01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:30:[m[K [01;31m[Kerror: [m[Kexpression cannot be used as a function
+   19 |                          (int[01;31m[K)[m[K response->sum);
+      |                              [01;31m[K^[m[K
+[01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:33:34:[m[K [01;31m[Kerror: [m[K‘[01m[KSubscriberCpp[m[K’ was not declared in this scope
+   33 |     auto node = std::make_shared<[01;31m[KSubscriberCpp[m[K>();
+      |                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:33:48:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmake_shared<<expression error> >()[m[K’
+   33 |     auto node = [01;31m[Kstd::make_shared<SubscriberCpp>()[m[K;
+      |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/usr/include/c++/11/memory:77[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+                 from [01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<_Tp> std::make_shared(_Args&& ...)[m[K’
+  875 |     [01;36m[Kmake_shared[m[K(_Args&&... __args)
+      |     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:33:48:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   33 |     auto node = [01;31m[Kstd::make_shared<SubscriberCpp>()[m[K;
+      |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+gmake[2]: *** [CMakeFiles/service_server.dir/build.make:76: CMakeFiles/service_server.dir/src/example_service_server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:249: CMakeFiles/service_server.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

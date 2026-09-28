@@ -1,0 +1,77 @@
+[0.000000] (-) TimerEvent: {}
+[0.000800] (-) JobUnselected: {'identifier': 'python_example'}
+[0.000857] (cpp_example) JobQueued: {'identifier': 'cpp_example', 'dependencies': OrderedDict()}
+[0.000884] (cpp_example) JobStarted: {'identifier': 'cpp_example'}
+[0.007915] (cpp_example) JobProgress: {'identifier': 'cpp_example', 'progress': 'cmake'}
+[0.008627] (cpp_example) JobProgress: {'identifier': 'cpp_example', 'progress': 'build'}
+[0.009715] (cpp_example) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/juan-pablo/ros2_ws/build/cpp_example', '--', '-j16', '-l16'], 'cwd': '/home/juan-pablo/ros2_ws/build/cpp_example', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'juan-pablo'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/juan-pablo'), ('OLDPWD', '/home/juan-pablo'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1821'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'juan-pablo'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'juan-pablo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SSD-ROBOTICA:@/tmp/.ICE-unix/1798,unix/SSD-ROBOTICA:/tmp/.ICE-unix/1798'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5c548125_3d57_4ebf_94c3_de762dfb52d9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.QIVCW3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.133'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/juan-pablo/ros2_ws/build/cpp_example'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.047228] (cpp_example) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target example_subscriber\x1b[0m\n'}
+[0.049752] (cpp_example) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target service_server\x1b[0m\n'}
+[0.062725] (cpp_example) StdoutLine: {'line': b'[ 20%] Built target test_node\n'}
+[0.063062] (cpp_example) StdoutLine: {'line': b'[ 60%] Built target service_client\n'}
+[0.063203] (cpp_example) StdoutLine: {'line': b'[ 60%] Built target example_publisher\n'}
+[0.065432] (cpp_example) StdoutLine: {'line': b'[ 80%] Built target example_subscriber\n'}
+[0.067793] (cpp_example) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object CMakeFiles/service_server.dir/src/example_service_server.cpp.o\x1b[0m\n'}
+[0.099465] (-) TimerEvent: {}
+[0.199763] (-) TimerEvent: {}
+[0.300122] (-) TimerEvent: {}
+[0.400542] (-) TimerEvent: {}
+[0.500860] (-) TimerEvent: {}
+[0.601167] (-) TimerEvent: {}
+[0.701506] (-) TimerEvent: {}
+[0.801802] (-) TimerEvent: {}
+[0.902165] (-) TimerEvent: {}
+[1.002570] (-) TimerEvent: {}
+[1.102861] (-) TimerEvent: {}
+[1.203215] (-) TimerEvent: {}
+[1.303538] (-) TimerEvent: {}
+[1.403880] (-) TimerEvent: {}
+[1.504323] (-) TimerEvent: {}
+[1.604680] (-) TimerEvent: {}
+[1.705047] (-) TimerEvent: {}
+[1.805408] (-) TimerEvent: {}
+[1.905713] (-) TimerEvent: {}
+[2.006032] (-) TimerEvent: {}
+[2.106424] (-) TimerEvent: {}
+[2.206698] (-) TimerEvent: {}
+[2.307046] (-) TimerEvent: {}
+[2.407363] (-) TimerEvent: {}
+[2.507680] (-) TimerEvent: {}
+[2.608065] (-) TimerEvent: {}
+[2.708360] (-) TimerEvent: {}
+[2.808652] (-) TimerEvent: {}
+[2.854515] (cpp_example) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable service_server\x1b[0m\n'}
+[2.908777] (-) TimerEvent: {}
+[2.976778] (cpp_example) StdoutLine: {'line': b'[100%] Built target service_server\n'}
+[2.985877] (cpp_example) CommandEnded: {'returncode': 0}
+[2.986595] (cpp_example) JobProgress: {'identifier': 'cpp_example', 'progress': 'install'}
+[2.995429] (cpp_example) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/juan-pablo/ros2_ws/build/cpp_example'], 'cwd': '/home/juan-pablo/ros2_ws/build/cpp_example', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'juan-pablo'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/juan-pablo'), ('OLDPWD', '/home/juan-pablo'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1821'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'juan-pablo'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'juan-pablo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SSD-ROBOTICA:@/tmp/.ICE-unix/1798,unix/SSD-ROBOTICA:/tmp/.ICE-unix/1798'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5c548125_3d57_4ebf_94c3_de762dfb52d9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.QIVCW3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.133'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/juan-pablo/ros2_ws/build/cpp_example'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.002002] (cpp_example) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.003680] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/test_node\n'}
+[3.003903] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_publisher\n'}
+[3.005105] (cpp_example) StdoutLine: {'line': b'-- Set runtime path of "/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_publisher" to ""\n'}
+[3.005320] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_subscriber\n'}
+[3.008235] (cpp_example) StdoutLine: {'line': b'-- Set runtime path of "/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_subscriber" to ""\n'}
+[3.008412] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_client\n'}
+[3.008867] (-) TimerEvent: {}
+[3.009272] (cpp_example) StdoutLine: {'line': b'-- Set runtime path of "/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_client" to ""\n'}
+[3.009460] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_server\n'}
+[3.009984] (cpp_example) StdoutLine: {'line': b'-- Set runtime path of "/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_server" to ""\n'}
+[3.010222] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/package_run_dependencies/cpp_example\n'}
+[3.010396] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/parent_prefix_path/cpp_example\n'}
+[3.010506] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/ament_prefix_path.sh\n'}
+[3.010568] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/ament_prefix_path.dsv\n'}
+[3.010675] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/path.sh\n'}
+[3.010737] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/path.dsv\n'}
+[3.010815] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.bash\n'}
+[3.010986] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.sh\n'}
+[3.011097] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.zsh\n'}
+[3.011153] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.dsv\n'}
+[3.011244] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/package.dsv\n'}
+[3.011343] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/packages/cpp_example\n'}
+[3.011453] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/cmake/cpp_exampleConfig.cmake\n'}
+[3.011512] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/cmake/cpp_exampleConfig-version.cmake\n'}
+[3.011566] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/package.xml\n'}
+[3.013296] (cpp_example) CommandEnded: {'returncode': 0}
+[3.030578] (cpp_example) JobEnded: {'identifier': 'cpp_example', 'rc': 0}
+[3.031098] (-) EventReactorShutdown: {}

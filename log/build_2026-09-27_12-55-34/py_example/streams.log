@@ -1,0 +1,28 @@
+[0.941s] Invoking command in '/home/juan-pablo/ros2_ws/src/py_example': PYTHONPATH=/home/juan-pablo/ros2_ws/build/py_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_example build --build-base /home/juan-pablo/ros2_ws/build/py_example/build install --record /home/juan-pablo/ros2_ws/build/py_example/install.log --install-scripts $base/lib/py_example --single-version-externally-managed install_data
+[1.222s] running egg_info
+[1.223s] writing ../../build/py_example/py_example.egg-info/PKG-INFO
+[1.223s] writing dependency_links to ../../build/py_example/py_example.egg-info/dependency_links.txt
+[1.223s] writing entry points to ../../build/py_example/py_example.egg-info/entry_points.txt
+[1.224s] writing requirements to ../../build/py_example/py_example.egg-info/requires.txt
+[1.224s] writing top-level names to ../../build/py_example/py_example.egg-info/top_level.txt
+[1.226s] reading manifest file '../../build/py_example/py_example.egg-info/SOURCES.txt'
+[1.228s] writing manifest file '../../build/py_example/py_example.egg-info/SOURCES.txt'
+[1.228s] running build
+[1.228s] running build_py
+[1.228s] copying py_example/__init__.py -> /home/juan-pablo/ros2_ws/build/py_example/build/lib/py_example
+[1.228s] running install
+[1.229s] running install_lib
+[1.230s] copying /home/juan-pablo/ros2_ws/build/py_example/build/lib/py_example/__init__.py -> /home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages/py_example
+[1.231s] byte-compiling /home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages/py_example/__init__.py to __init__.cpython-310.pyc
+[1.232s] running install_data
+[1.232s] copying resource/py_example -> /home/juan-pablo/ros2_ws/install/py_example/share/ament_index/resource_index/packages
+[1.232s] copying package.xml -> /home/juan-pablo/ros2_ws/install/py_example/share/py_example
+[1.232s] running install_egg_info
+[1.234s] removing '/home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages/py_example-0.0.0-py3.10.egg-info' (and everything under it)
+[1.235s] Copying ../../build/py_example/py_example.egg-info to /home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages/py_example-0.0.0-py3.10.egg-info
+[1.236s] running install_scripts
+[1.257s] Installing py_publisher_homework script to /home/juan-pablo/ros2_ws/install/py_example/lib/py_example
+[1.258s] Installing py_subscriber_homework script to /home/juan-pablo/ros2_ws/install/py_example/lib/py_example
+[1.258s] Installing test_node script to /home/juan-pablo/ros2_ws/install/py_example/lib/py_example
+[1.259s] writing list of installed files to '/home/juan-pablo/ros2_ws/build/py_example/install.log'
+[1.281s] Invoked command in '/home/juan-pablo/ros2_ws/src/py_example' returned '0': PYTHONPATH=/home/juan-pablo/ros2_ws/build/py_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_example build --build-base /home/juan-pablo/ros2_ws/build/py_example/build install --record /home/juan-pablo/ros2_ws/build/py_example/install.log --install-scripts $base/lib/py_example --single-version-externally-managed install_data

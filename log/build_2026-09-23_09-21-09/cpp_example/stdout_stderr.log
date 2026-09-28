@@ -1,0 +1,26 @@
+[ 20%] Built target test_node
+[ 90%] Built target example_publisher
+[ 90%] Built target example_subscriber
+[ 90%] Built target service_client
+[100%] Built target service_server
+-- Install configuration: ""
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/test_node
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_publisher
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_subscriber
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_client
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_server
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/package_run_dependencies/cpp_example
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/parent_prefix_path/cpp_example
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/ament_prefix_path.sh
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/path.sh
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/path.dsv
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.bash
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.sh
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.zsh
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.dsv
+-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/package.dsv
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/packages/cpp_example
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/cmake/cpp_exampleConfig.cmake
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/cmake/cpp_exampleConfig-version.cmake
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/package.xml

@@ -1,0 +1,30 @@
+[0.012s] Invoking command in '/home/juan-pablo/ros2_ws/src/build/robx7_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble /usr/bin/cmake /home/juan-pablo/ros2_ws/src/robx7_interfaces -DCMAKE_INSTALL_PREFIX=/home/juan-pablo/ros2_ws/src/install/robx7_interfaces
+[0.054s] -- The C compiler identification is GNU 11.4.0
+[0.096s] -- The CXX compiler identification is GNU 11.4.0
+[0.101s] -- Detecting C compiler ABI info
+[0.154s] -- Detecting C compiler ABI info - done
+[0.161s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.161s] -- Detecting C compile features
+[0.162s] -- Detecting C compile features - done
+[0.164s] -- Detecting CXX compiler ABI info
+[0.225s] -- Detecting CXX compiler ABI info - done
+[0.233s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.234s] -- Detecting CXX compile features
+[0.234s] -- Detecting CXX compile features - done
+[0.236s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.358s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.436s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.439s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.444s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.475s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.504s] [31mCMake Error at /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:93 (message):
+[0.505s]   rosidl_generate_interfaces() the passed file 'msg/HardwareStatus.msg'
+[0.505s]   doesn't exist relative to the CMAKE_CURRENT_SOURCE_DIR
+[0.505s]   '/home/juan-pablo/ros2_ws/src/robx7_interfaces'
+[0.505s] Call Stack (most recent call first):
+[0.505s]   CMakeLists.txt:12 (rosidl_generate_interfaces)
+[0.505s] 
+[0.505s] [0m
+[0.505s] -- Configuring incomplete, errors occurred!
+[0.505s] See also "/home/juan-pablo/ros2_ws/src/build/robx7_interfaces/CMakeFiles/CMakeOutput.log".
+[0.509s] Invoked command in '/home/juan-pablo/ros2_ws/src/build/robx7_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble /usr/bin/cmake /home/juan-pablo/ros2_ws/src/robx7_interfaces -DCMAKE_INSTALL_PREFIX=/home/juan-pablo/ros2_ws/src/install/robx7_interfaces

@@ -1,0 +1,21 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robx7_interfaces/msg/detail/dds_fastrtps/custom_string__type_support.cpp.o"
+  "CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robx7_interfaces/msg/detail/dds_fastrtps/custom_string__type_support.cpp.o.d"
+  "CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robx7_interfaces/msg/detail/dds_fastrtps/hardware_status__type_support.cpp.o"
+  "CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robx7_interfaces/msg/detail/dds_fastrtps/hardware_status__type_support.cpp.o.d"
+  "CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robx7_interfaces/srv/detail/dds_fastrtps/sumar_dos_flotantes__type_support.cpp.o"
+  "CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robx7_interfaces/srv/detail/dds_fastrtps/sumar_dos_flotantes__type_support.cpp.o.d"
+  "librobx7_interfaces__rosidl_typesupport_fastrtps_cpp.pdb"
+  "librobx7_interfaces__rosidl_typesupport_fastrtps_cpp.so"
+  "rosidl_typesupport_fastrtps_cpp/robx7_interfaces/msg/detail/custom_string__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/robx7_interfaces/msg/detail/dds_fastrtps/custom_string__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/robx7_interfaces/msg/detail/dds_fastrtps/hardware_status__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/robx7_interfaces/msg/detail/hardware_status__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/robx7_interfaces/srv/detail/dds_fastrtps/sumar_dos_flotantes__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/robx7_interfaces/srv/detail/sumar_dos_flotantes__rosidl_typesupport_fastrtps_cpp.hpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

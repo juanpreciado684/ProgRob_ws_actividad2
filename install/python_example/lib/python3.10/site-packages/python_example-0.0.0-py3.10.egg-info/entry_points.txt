@@ -1,0 +1,3 @@
+[console_scripts]
+test_node = python_example.test_node:main
+

@@ -1,0 +1,38 @@
+[0.011s] Invoking command in '/home/juan-pablo/ros2_ws/build/cpp_example': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/cpp_example -- -j16 -l16
+[0.047s] [35m[1mConsolidate compiler generated dependencies of target example_subscriber[0m
+[0.049s] [35m[1mConsolidate compiler generated dependencies of target service_server[0m
+[0.062s] [ 20%] Built target test_node
+[0.062s] [ 60%] Built target service_client
+[0.062s] [ 60%] Built target example_publisher
+[0.065s] [ 80%] Built target example_subscriber
+[0.067s] [ 90%] [32mBuilding CXX object CMakeFiles/service_server.dir/src/example_service_server.cpp.o[0m
+[2.854s] [100%] [32m[1mLinking CXX executable service_server[0m
+[2.976s] [100%] Built target service_server
+[2.985s] Invoked command in '/home/juan-pablo/ros2_ws/build/cpp_example' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/cpp_example -- -j16 -l16
+[2.995s] Invoking command in '/home/juan-pablo/ros2_ws/build/cpp_example': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/juan-pablo/ros2_ws/build/cpp_example
+[3.001s] -- Install configuration: ""
+[3.003s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/test_node
+[3.003s] -- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_publisher
+[3.004s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_publisher" to ""
+[3.004s] -- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_subscriber
+[3.007s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_subscriber" to ""
+[3.008s] -- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_client
+[3.009s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_client" to ""
+[3.009s] -- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_server
+[3.009s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_server" to ""
+[3.009s] -- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/package_run_dependencies/cpp_example
+[3.010s] -- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/parent_prefix_path/cpp_example
+[3.010s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/ament_prefix_path.sh
+[3.010s] -- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/ament_prefix_path.dsv
+[3.010s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/path.sh
+[3.010s] -- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/path.dsv
+[3.010s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.bash
+[3.010s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.sh
+[3.010s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.zsh
+[3.010s] -- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.dsv
+[3.010s] -- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/package.dsv
+[3.010s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/packages/cpp_example
+[3.011s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/cmake/cpp_exampleConfig.cmake
+[3.011s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/cmake/cpp_exampleConfig-version.cmake
+[3.011s] -- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/package.xml
+[3.013s] Invoked command in '/home/juan-pablo/ros2_ws/build/cpp_example' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/juan-pablo/ros2_ws/build/cpp_example

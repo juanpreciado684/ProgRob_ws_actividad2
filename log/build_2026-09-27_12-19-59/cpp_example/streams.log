@@ -1,0 +1,25 @@
+[0.012s] Invoking command in '/home/juan-pablo/ros2_ws/build/cpp_example': CMAKE_PREFIX_PATH=/home/juan-pablo/ros2_ws/install/robx7_interfaces:/home/juan-pablo/ros2_ws/install/cpp_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/cpp_example -- -j16 -l16
+[0.040s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.193s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.228s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.232s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.241s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.257s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.276s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.317s] -- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.319s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.434s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.501s] -- Found example_interfaces: 0.9.3 (/opt/ros/humble/share/example_interfaces/cmake)
+[0.548s] -- Found robx7_interfaces: 0.0.0 (/home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake)
+[0.560s] [31mCMake Error at CMakeLists.txt:30 (add_executable):
+[0.560s]   add_executable cannot create target "custom_server_cpp" because another
+[0.561s]   target with the same name already exists.  The existing target is an
+[0.561s]   executable created in source directory
+[0.561s]   "/home/juan-pablo/ros2_ws/src/cpp_example".  See documentation for policy
+[0.561s]   CMP0002 for more details.
+[0.561s] 
+[0.561s] [0m
+[0.658s] -- Configuring incomplete, errors occurred!
+[0.658s] See also "/home/juan-pablo/ros2_ws/build/cpp_example/CMakeFiles/CMakeOutput.log".
+[0.666s] gmake: *** [Makefile:595: cmake_check_build_system] Error 1
+[0.669s] Invoked command in '/home/juan-pablo/ros2_ws/build/cpp_example' returned '2': CMAKE_PREFIX_PATH=/home/juan-pablo/ros2_ws/install/robx7_interfaces:/home/juan-pablo/ros2_ws/install/cpp_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/cpp_example -- -j16 -l16

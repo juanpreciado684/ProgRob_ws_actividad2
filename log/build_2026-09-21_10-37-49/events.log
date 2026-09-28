@@ -1,0 +1,238 @@
+[0.000000] (-) TimerEvent: {}
+[0.000148] (cpp_example) JobQueued: {'identifier': 'cpp_example', 'dependencies': OrderedDict()}
+[0.000203] (python_example) JobQueued: {'identifier': 'python_example', 'dependencies': OrderedDict()}
+[0.000271] (cpp_example) JobStarted: {'identifier': 'cpp_example'}
+[0.013980] (python_example) JobStarted: {'identifier': 'python_example'}
+[0.025233] (cpp_example) JobProgress: {'identifier': 'cpp_example', 'progress': 'cmake'}
+[0.028330] (cpp_example) JobProgress: {'identifier': 'cpp_example', 'progress': 'build'}
+[0.029631] (cpp_example) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/juan-pablo/ros2_ws/build/cpp_example', '--', '-j16', '-l16'], 'cwd': '/home/juan-pablo/ros2_ws/build/cpp_example', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'juan-pablo'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/juan-pablo'), ('OLDPWD', '/home'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1836'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'juan-pablo'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'juan-pablo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SSD-ROBOTICA:@/tmp/.ICE-unix/1797,unix/SSD-ROBOTICA:/tmp/.ICE-unix/1797'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/9a6a4cf5_a086_4e46_bbf2_fa84b67f5e62'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.X1B9V3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.98'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/cpp_example:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/juan-pablo/ros2_ws/build/cpp_example'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/juan-pablo/ros2_ws/install/python_example/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install/cpp_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble')]), 'shell': False}
+[0.098811] (-) TimerEvent: {}
+[0.145223] (cpp_example) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.198931] (-) TimerEvent: {}
+[0.299311] (-) TimerEvent: {}
+[0.330856] (cpp_example) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.393955] (cpp_example) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.399766] (-) TimerEvent: {}
+[0.400476] (cpp_example) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.415138] (cpp_example) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.452059] (cpp_example) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.475848] (cpp_example) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.499860] (-) TimerEvent: {}
+[0.542726] (cpp_example) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.546469] (cpp_example) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.599960] (-) TimerEvent: {}
+[0.681242] (cpp_example) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.700102] (-) TimerEvent: {}
+[0.800465] (-) TimerEvent: {}
+[0.824388] (cpp_example) StdoutLine: {'line': b'-- Found example_interfaces: 0.9.3 (/opt/ros/humble/share/example_interfaces/cmake)\n'}
+[0.900592] (-) TimerEvent: {}
+[1.001046] (-) TimerEvent: {}
+[1.047514] (cpp_example) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.085552] (cpp_example) StdoutLine: {'line': b'-- Generating done\n'}
+[1.098445] (cpp_example) StdoutLine: {'line': b'-- Build files have been written to: /home/juan-pablo/ros2_ws/build/cpp_example\n'}
+[1.101159] (-) TimerEvent: {}
+[1.113443] (python_example) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/python_example', 'build', '--build-base', '/home/juan-pablo/ros2_ws/build/python_example/build', 'install', '--record', '/home/juan-pablo/ros2_ws/build/python_example/install.log', '--install-scripts', '$base/lib/python_example', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/juan-pablo/ros2_ws/src/python_example', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'juan-pablo', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/juan-pablo', 'OLDPWD': '/home', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1836', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/juan-pablo/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'juan-pablo', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'juan-pablo', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/SSD-ROBOTICA:@/tmp/.ICE-unix/1797,unix/SSD-ROBOTICA:/tmp/.ICE-unix/1797', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/9a6a4cf5_a086_4e46_bbf2_fa84b67f5e62', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.X1B9V3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.98', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/cpp_example:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/juan-pablo/ros2_ws/build/python_example', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/juan-pablo/ros2_ws/build/python_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/juan-pablo/ros2_ws/install/python_example/lib/python3.10/site-packages:/home/juan-pablo/ros2_ws/install/python_example/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/juan-pablo/ros2_ws/install/cpp_example'}, 'shell': False}
+[1.137025] (cpp_example) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target test_node\x1b[0m\n'}
+[1.151047] (cpp_example) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/service_client.dir/src/example_service_client.cpp.o\x1b[0m\n'}
+[1.151394] (cpp_example) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/service_server.dir/src/example_service_server.cpp.o\x1b[0m\n'}
+[1.151596] (cpp_example) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/example_publisher.dir/src/example_publisher.cpp.o\x1b[0m\n'}
+[1.201291] (-) TimerEvent: {}
+[1.237613] (cpp_example) StdoutLine: {'line': b'[ 62%] Built target test_node\n'}
+[1.301423] (-) TimerEvent: {}
+[1.401808] (-) TimerEvent: {}
+[1.498372] (python_example) StdoutLine: {'line': b'running egg_info\n'}
+[1.499708] (python_example) StdoutLine: {'line': b'writing ../../build/python_example/python_example.egg-info/PKG-INFO\n'}
+[1.500255] (python_example) StdoutLine: {'line': b'writing dependency_links to ../../build/python_example/python_example.egg-info/dependency_links.txt\n'}
+[1.500570] (python_example) StdoutLine: {'line': b'writing entry points to ../../build/python_example/python_example.egg-info/entry_points.txt\n'}
+[1.500947] (python_example) StdoutLine: {'line': b'writing requirements to ../../build/python_example/python_example.egg-info/requires.txt\n'}
+[1.501392] (python_example) StdoutLine: {'line': b'writing top-level names to ../../build/python_example/python_example.egg-info/top_level.txt\n'}
+[1.501888] (-) TimerEvent: {}
+[1.504212] (python_example) StdoutLine: {'line': b"reading manifest file '../../build/python_example/python_example.egg-info/SOURCES.txt'\n"}
+[1.505985] (python_example) StdoutLine: {'line': b"writing manifest file '../../build/python_example/python_example.egg-info/SOURCES.txt'\n"}
+[1.506461] (python_example) StdoutLine: {'line': b'running build\n'}
+[1.506772] (python_example) StdoutLine: {'line': b'running build_py\n'}
+[1.507174] (python_example) StdoutLine: {'line': b'running install\n'}
+[1.507856] (python_example) StdoutLine: {'line': b'running install_lib\n'}
+[1.509577] (python_example) StdoutLine: {'line': b'running install_data\n'}
+[1.509945] (python_example) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.513487] (python_example) StdoutLine: {'line': b"removing '/home/juan-pablo/ros2_ws/install/python_example/lib/python3.10/site-packages/python_example-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[1.514210] (python_example) StdoutLine: {'line': b'Copying ../../build/python_example/python_example.egg-info to /home/juan-pablo/ros2_ws/install/python_example/lib/python3.10/site-packages/python_example-0.0.0-py3.10.egg-info\n'}
+[1.517075] (python_example) StdoutLine: {'line': b'running install_scripts\n'}
+[1.550017] (python_example) StdoutLine: {'line': b'Installing test_node script to /home/juan-pablo/ros2_ws/install/python_example/lib/python_example\n'}
+[1.550756] (python_example) StdoutLine: {'line': b"writing list of installed files to '/home/juan-pablo/ros2_ws/build/python_example/install.log'\n"}
+[1.580058] (python_example) CommandEnded: {'returncode': 0}
+[1.602564] (-) TimerEvent: {}
+[1.613799] (python_example) JobEnded: {'identifier': 'python_example', 'rc': 0}
+[1.702646] (-) TimerEvent: {}
+[1.803094] (-) TimerEvent: {}
+[1.903489] (-) TimerEvent: {}
+[2.004049] (-) TimerEvent: {}
+[2.104477] (-) TimerEvent: {}
+[2.204978] (-) TimerEvent: {}
+[2.305388] (-) TimerEvent: {}
+[2.405852] (-) TimerEvent: {}
+[2.506318] (-) TimerEvent: {}
+[2.606816] (-) TimerEvent: {}
+[2.707209] (-) TimerEvent: {}
+[2.807638] (-) TimerEvent: {}
+[2.908075] (-) TimerEvent: {}
+[3.008485] (-) TimerEvent: {}
+[3.108961] (-) TimerEvent: {}
+[3.209334] (-) TimerEvent: {}
+[3.309767] (-) TimerEvent: {}
+[3.410168] (-) TimerEvent: {}
+[3.510575] (-) TimerEvent: {}
+[3.611004] (-) TimerEvent: {}
+[3.711398] (-) TimerEvent: {}
+[3.811856] (-) TimerEvent: {}
+[3.912244] (-) TimerEvent: {}
+[4.012655] (-) TimerEvent: {}
+[4.113073] (-) TimerEvent: {}
+[4.213480] (-) TimerEvent: {}
+[4.313947] (-) TimerEvent: {}
+[4.414382] (-) TimerEvent: {}
+[4.514858] (-) TimerEvent: {}
+[4.615251] (-) TimerEvent: {}
+[4.655157] (cpp_example) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[4.655521] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[4.655760] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[4.655934] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[4.656079] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[4.656178] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[4.656349] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[4.656564] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[4.657094] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.657276] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[4.657460] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[4.657627] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:1\x1b[m\x1b[K:\n'}
+[4.657831] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ServiceServerCpp::callbackAddTwoInts(std::shared_ptr<example_interfaces::srv::AddTwoInts_Request_<std::allocator<void> > >, std::shared_ptr<example_interfaces::srv::AddTwoInts_Response_<std::allocator<void> > >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.657985] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:11:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K|\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.658170] (cpp_example) StderrLine: {'line': b'   19 |         | \x1b[01;31m\x1b[K|\x1b[m\x1b[K | | |  | | | | | | | |(int) response->sum);\n'}
+[4.658336] (cpp_example) StderrLine: {'line': b'      |           \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.658441] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K|\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.658580] (cpp_example) StderrLine: {'line': b'   19 |         | | \x1b[01;31m\x1b[K|\x1b[m\x1b[K | |  | | | | | | | |(int) response->sum);\n'}
+[4.658952] (cpp_example) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.659072] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:15:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K|\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.659184] (cpp_example) StderrLine: {'line': b'   19 |         | | | \x1b[01;31m\x1b[K|\x1b[m\x1b[K |  | | | | | | | |(int) response->sum);\n'}
+[4.659290] (cpp_example) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.659393] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K|\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.659496] (cpp_example) StderrLine: {'line': b'   19 |         | | | | \x1b[01;31m\x1b[K|\x1b[m\x1b[K  | | | | | | | |(int) response->sum);\n'}
+[4.659646] (cpp_example) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.659754] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:20:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K|\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.659889] (cpp_example) StderrLine: {'line': b'   19 |         | | | | |  \x1b[01;31m\x1b[K|\x1b[m\x1b[K | | | | | | |(int) response->sum);\n'}
+[4.659982] (cpp_example) StderrLine: {'line': b'      |                    \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.660075] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:22:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K|\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.660170] (cpp_example) StderrLine: {'line': b'   19 |         | | | | |  | \x1b[01;31m\x1b[K|\x1b[m\x1b[K | | | | | |(int) response->sum);\n'}
+[4.660263] (cpp_example) StderrLine: {'line': b'      |                      \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.660355] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:24:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K|\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.660448] (cpp_example) StderrLine: {'line': b'   19 |         | | | | |  | | \x1b[01;31m\x1b[K|\x1b[m\x1b[K | | | | |(int) response->sum);\n'}
+[4.660596] (cpp_example) StderrLine: {'line': b'      |                        \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.660741] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K|\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.660836] (cpp_example) StderrLine: {'line': b'   19 |         | | | | |  | | | \x1b[01;31m\x1b[K|\x1b[m\x1b[K | | | |(int) response->sum);\n'}
+[4.660928] (cpp_example) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.661020] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:28:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K|\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.661130] (cpp_example) StderrLine: {'line': b'   19 |         | | | | |  | | | | \x1b[01;31m\x1b[K|\x1b[m\x1b[K | | |(int) response->sum);\n'}
+[4.661223] (cpp_example) StderrLine: {'line': b'      |                            \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.661316] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K|\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.661410] (cpp_example) StderrLine: {'line': b'   19 |         | | | | |  | | | | | \x1b[01;31m\x1b[K|\x1b[m\x1b[K | |(int) response->sum);\n'}
+[4.661502] (cpp_example) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.661694] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:32:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K|\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.661791] (cpp_example) StderrLine: {'line': b'   19 |         | | | | |  | | | | | | \x1b[01;31m\x1b[K|\x1b[m\x1b[K |(int) response->sum);\n'}
+[4.661883] (cpp_example) StderrLine: {'line': b'      |                                \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.661974] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:34:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K|\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.662078] (cpp_example) StderrLine: {'line': b'   19 |         | | | | |  | | | | | | | \x1b[01;31m\x1b[K|\x1b[m\x1b[K(int) response->sum);\n'}
+[4.662171] (cpp_example) StderrLine: {'line': b'      |                                  \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.662266] (cpp_example) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[4.662360] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[4.662454] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[4.662603] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[4.662745] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[4.662839] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[4.662932] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[4.663033] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[4.663127] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.663220] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[4.663312] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[4.663404] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_client.cpp:1\x1b[m\x1b[K:\n'}
+[4.663495] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_client.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ServiceClientCpp::callAddTwoIntsService(int, int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.663646] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_client.cpp:31:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.663755] (cpp_example) StderrLine: {'line': b'   31 |                  (\x1b[01;31m\x1b[Kint\x1b[m\x1b[K) response->sum);\n'}
+[4.663849] (cpp_example) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.663942] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_client.cpp:31:22:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpression cannot be used as a function\n'}
+[4.664036] (cpp_example) StderrLine: {'line': b'   31 |                  (int\x1b[01;31m\x1b[K)\x1b[m\x1b[K response->sum);\n'}
+[4.664128] (cpp_example) StderrLine: {'line': b'      |                      \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.664219] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_client.cpp:14:40:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ka\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.664317] (cpp_example) StderrLine: {'line': b'   14 |         void callAddTwoIntsService(\x1b[01;35m\x1b[Kint a\x1b[m\x1b[K, int b)\n'}
+[4.664420] (cpp_example) StderrLine: {'line': b'      |                                    \x1b[01;35m\x1b[K~~~~^\x1b[m\x1b[K\n'}
+[4.664512] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_client.cpp:14:47:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kb\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.664731] (cpp_example) StderrLine: {'line': b'   14 |         void callAddTwoIntsService(int a, \x1b[01;35m\x1b[Kint b\x1b[m\x1b[K)\n'}
+[4.664830] (cpp_example) StderrLine: {'line': b'      |                                           \x1b[01;35m\x1b[K~~~~^\x1b[m\x1b[K\n'}
+[4.667128] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_client.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint main(int, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.667420] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_client.cpp:42:34:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KSubscriberCpp\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.667680] (cpp_example) StderrLine: {'line': b'   42 |     auto node = std::make_shared<\x1b[01;31m\x1b[KSubscriberCpp\x1b[m\x1b[K>();\n'}
+[4.667841] (cpp_example) StderrLine: {'line': b'      |                                  \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.668251] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_client.cpp:42:48:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Kmake_shared<<expression error> >()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.668434] (cpp_example) StderrLine: {'line': b'   42 |     auto node = \x1b[01;31m\x1b[Kstd::make_shared<SubscriberCpp>()\x1b[m\x1b[K;\n'}
+[4.668573] (cpp_example) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[4.668789] (cpp_example) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/memory:77\x1b[m\x1b[K,\n'}
+[4.668891] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[4.668988] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_client.cpp:1\x1b[m\x1b[K:\n'}
+[4.669083] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:875:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<_Tp> std::make_shared(_Args&& ...)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.669180] (cpp_example) StderrLine: {'line': b'  875 |     \x1b[01;36m\x1b[Kmake_shared\x1b[m\x1b[K(_Args&&... __args)\n'}
+[4.669275] (cpp_example) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.669367] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:875:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[4.669460] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_client.cpp:42:48:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[4.669620] (cpp_example) StderrLine: {'line': b'   42 |     auto node = \x1b[01;31m\x1b[Kstd::make_shared<SubscriberCpp>()\x1b[m\x1b[K;\n'}
+[4.669725] (cpp_example) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[4.675417] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint main(int, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.675914] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:33:34:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KSubscriberCpp\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.676132] (cpp_example) StderrLine: {'line': b'   33 |     auto node = std::make_shared<\x1b[01;31m\x1b[KSubscriberCpp\x1b[m\x1b[K>();\n'}
+[4.676317] (cpp_example) StderrLine: {'line': b'      |                                  \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.676459] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:33:48:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Kmake_shared<<expression error> >()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.676659] (cpp_example) StderrLine: {'line': b'   33 |     auto node = \x1b[01;31m\x1b[Kstd::make_shared<SubscriberCpp>()\x1b[m\x1b[K;\n'}
+[4.676761] (cpp_example) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[4.676897] (cpp_example) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/memory:77\x1b[m\x1b[K,\n'}
+[4.676991] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[4.677087] (cpp_example) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:1\x1b[m\x1b[K:\n'}
+[4.677199] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:875:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<_Tp> std::make_shared(_Args&& ...)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.677300] (cpp_example) StderrLine: {'line': b'  875 |     \x1b[01;36m\x1b[Kmake_shared\x1b[m\x1b[K(_Args&&... __args)\n'}
+[4.677425] (cpp_example) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.677537] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:875:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[4.677664] (cpp_example) StderrLine: {'line': b'\x1b[01m\x1b[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:33:48:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[4.677760] (cpp_example) StderrLine: {'line': b'   33 |     auto node = \x1b[01;31m\x1b[Kstd::make_shared<SubscriberCpp>()\x1b[m\x1b[K;\n'}
+[4.677855] (cpp_example) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[4.715382] (-) TimerEvent: {}
+[4.815825] (-) TimerEvent: {}
+[4.916229] (-) TimerEvent: {}
+[5.016639] (-) TimerEvent: {}
+[5.117103] (-) TimerEvent: {}
+[5.217480] (-) TimerEvent: {}
+[5.317958] (-) TimerEvent: {}
+[5.418330] (-) TimerEvent: {}
+[5.426640] (cpp_example) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/service_client.dir/build.make:76: CMakeFiles/service_client.dir/src/example_service_client.cpp.o] Error 1\n'}
+[5.427291] (cpp_example) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:195: CMakeFiles/service_client.dir/all] Error 2\n'}
+[5.427522] (cpp_example) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[5.452299] (cpp_example) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/service_server.dir/build.make:76: CMakeFiles/service_server.dir/src/example_service_server.cpp.o] Error 1\n'}
+[5.452883] (cpp_example) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:221: CMakeFiles/service_server.dir/all] Error 2\n'}
+[5.518442] (-) TimerEvent: {}
+[5.618826] (-) TimerEvent: {}
+[5.719278] (-) TimerEvent: {}
+[5.819670] (-) TimerEvent: {}
+[5.920001] (-) TimerEvent: {}
+[6.020366] (-) TimerEvent: {}
+[6.120764] (-) TimerEvent: {}
+[6.221142] (-) TimerEvent: {}
+[6.321501] (-) TimerEvent: {}
+[6.421917] (-) TimerEvent: {}
+[6.522257] (-) TimerEvent: {}
+[6.614477] (cpp_example) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable example_publisher\x1b[0m\n'}
+[6.622330] (-) TimerEvent: {}
+[6.722805] (-) TimerEvent: {}
+[6.823397] (-) TimerEvent: {}
+[6.923791] (-) TimerEvent: {}
+[7.024090] (-) TimerEvent: {}
+[7.041189] (cpp_example) StdoutLine: {'line': b'[ 75%] Built target example_publisher\n'}
+[7.042588] (cpp_example) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[7.045109] (cpp_example) CommandEnded: {'returncode': 2}
+[7.057075] (cpp_example) JobEnded: {'identifier': 'cpp_example', 'rc': 2}
+[7.068403] (-) EventReactorShutdown: {}

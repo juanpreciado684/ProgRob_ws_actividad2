@@ -1,0 +1,8 @@
+msg/CustomString.idl
+msg/CustomString.msg
+msg/HardwareStatus.idl
+msg/HardwareStatus.msg
+srv/SumarDosFlotantes.idl
+srv/SumarDosFlotantes.srv
+srv/SumarDosFlotantes_Request.msg
+srv/SumarDosFlotantes_Response.msg

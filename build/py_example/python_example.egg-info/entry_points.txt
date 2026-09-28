@@ -1,0 +1,5 @@
+[console_scripts]
+publisher_homework = python_example.publisher_homework:main
+subscriber_homework = python_example.subscriber_homework:main
+test_node = python_example.test_node:main
+

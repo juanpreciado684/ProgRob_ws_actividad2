@@ -1,0 +1,419 @@
+[0.000000] (-) TimerEvent: {}
+[0.000178] (python_example) JobQueued: {'identifier': 'python_example', 'dependencies': OrderedDict()}
+[0.000400] (robx7_interfaces) JobQueued: {'identifier': 'robx7_interfaces', 'dependencies': OrderedDict()}
+[0.000431] (cpp_example) JobQueued: {'identifier': 'cpp_example', 'dependencies': OrderedDict([('robx7_interfaces', '/home/juan-pablo/ros2_ws/install/robx7_interfaces')])}
+[0.000456] (robx7_interfaces) JobStarted: {'identifier': 'robx7_interfaces'}
+[0.005017] (python_example) JobStarted: {'identifier': 'python_example'}
+[0.010997] (robx7_interfaces) JobProgress: {'identifier': 'robx7_interfaces', 'progress': 'cmake'}
+[0.011897] (robx7_interfaces) JobProgress: {'identifier': 'robx7_interfaces', 'progress': 'build'}
+[0.012680] (robx7_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/juan-pablo/ros2_ws/build/robx7_interfaces', '--', '-j16', '-l16'], 'cwd': '/home/juan-pablo/ros2_ws/build/robx7_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'juan-pablo'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/juan-pablo'), ('OLDPWD', '/home/juan-pablo/ros2_ws/src/robx7_interfaces'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1874'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'juan-pablo'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'juan-pablo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SSD-ROBOTICA:@/tmp/.ICE-unix/1808,unix/SSD-ROBOTICA:/tmp/.ICE-unix/1808'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/a873802f_bdbf_4527_b1a5_e68d0bf93b45'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.DJGCW3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.154'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/cpp_example:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/juan-pablo/ros2_ws/build/robx7_interfaces'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/juan-pablo/ros2_ws/install/python_example/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install/cpp_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble')]), 'shell': False}
+[0.056130] (robx7_interfaces) StdoutLine: {'line': b'[  2%] Built target robx7_interfaces__rs\n'}
+[0.056573] (robx7_interfaces) StdoutLine: {'line': b'[  4%] Built target robx7_interfaces__cpp\n'}
+[0.057979] (robx7_interfaces) StdoutLine: {'line': b'[ 14%] Built target robx7_interfaces__rosidl_generator_c\n'}
+[0.067594] (robx7_interfaces) StdoutLine: {'line': b'[ 14%] Built target ament_cmake_python_copy_robx7_interfaces\n'}
+[0.080525] (robx7_interfaces) StdoutLine: {'line': b'[ 25%] Built target robx7_interfaces__rosidl_typesupport_cpp\n'}
+[0.080916] (robx7_interfaces) StdoutLine: {'line': b'[ 37%] Built target robx7_interfaces__rosidl_typesupport_c\n'}
+[0.081085] (robx7_interfaces) StdoutLine: {'line': b'[ 45%] Built target robx7_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[0.081400] (robx7_interfaces) StdoutLine: {'line': b'[ 56%] Built target robx7_interfaces__rosidl_typesupport_introspection_c\n'}
+[0.082273] (robx7_interfaces) StdoutLine: {'line': b'[ 68%] Built target robx7_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[0.082609] (robx7_interfaces) StdoutLine: {'line': b'[ 77%] Built target robx7_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[0.098691] (robx7_interfaces) StdoutLine: {'line': b'[ 77%] Built target robx7_interfaces\n'}
+[0.099346] (-) TimerEvent: {}
+[0.114710] (robx7_interfaces) StdoutLine: {'line': b'[ 79%] Built target robx7_interfaces__py\n'}
+[0.132762] (robx7_interfaces) StdoutLine: {'line': b'[ 87%] Built target robx7_interfaces__rosidl_generator_py\n'}
+[0.154036] (robx7_interfaces) StdoutLine: {'line': b'[ 97%] Built target robx7_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.154354] (robx7_interfaces) StdoutLine: {'line': b'[100%] Built target robx7_interfaces__rosidl_typesupport_c__pyext\n'}
+[0.154608] (robx7_interfaces) StdoutLine: {'line': b'[100%] Built target robx7_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[0.199434] (-) TimerEvent: {}
+[0.299675] (-) TimerEvent: {}
+[0.301543] (robx7_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[0.302225] (robx7_interfaces) StdoutLine: {'line': b'writing robx7_interfaces.egg-info/PKG-INFO\n'}
+[0.302611] (robx7_interfaces) StdoutLine: {'line': b'writing dependency_links to robx7_interfaces.egg-info/dependency_links.txt\n'}
+[0.302997] (robx7_interfaces) StdoutLine: {'line': b'writing top-level names to robx7_interfaces.egg-info/top_level.txt\n'}
+[0.304892] (robx7_interfaces) StdoutLine: {'line': b"reading manifest file 'robx7_interfaces.egg-info/SOURCES.txt'\n"}
+[0.305577] (robx7_interfaces) StdoutLine: {'line': b"writing manifest file 'robx7_interfaces.egg-info/SOURCES.txt'\n"}
+[0.323822] (robx7_interfaces) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_robx7_interfaces_egg\n'}
+[0.334862] (robx7_interfaces) CommandEnded: {'returncode': 0}
+[0.335609] (robx7_interfaces) JobProgress: {'identifier': 'robx7_interfaces', 'progress': 'install'}
+[0.341912] (robx7_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/juan-pablo/ros2_ws/build/robx7_interfaces'], 'cwd': '/home/juan-pablo/ros2_ws/build/robx7_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'juan-pablo'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/juan-pablo'), ('OLDPWD', '/home/juan-pablo/ros2_ws/src/robx7_interfaces'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1874'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'juan-pablo'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'juan-pablo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SSD-ROBOTICA:@/tmp/.ICE-unix/1808,unix/SSD-ROBOTICA:/tmp/.ICE-unix/1808'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/a873802f_bdbf_4527_b1a5_e68d0bf93b45'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.DJGCW3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.154'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/cpp_example:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/juan-pablo/ros2_ws/build/robx7_interfaces'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/juan-pablo/ros2_ws/install/python_example/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install/cpp_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble')]), 'shell': False}
+[0.348454] (robx7_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.348824] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/ament_index/resource_index/rosidl_interfaces/robx7_interfaces\n'}
+[0.349210] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces\n'}
+[0.349537] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg\n'}
+[0.349689] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.349855] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail\n'}
+[0.349970] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__functions.c\n'}
+[0.350082] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__struct.h\n'}
+[0.350201] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__functions.h\n'}
+[0.350364] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__struct.h\n'}
+[0.350550] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__functions.h\n'}
+[0.350629] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__type_support.h\n'}
+[0.350716] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__functions.c\n'}
+[0.350983] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__type_support.h\n'}
+[0.351107] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/hardware_status.h\n'}
+[0.351268] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/custom_string.h\n'}
+[0.351470] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv\n'}
+[0.351569] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/sumar_dos_flotantes.h\n'}
+[0.351639] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail\n'}
+[0.351731] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.c\n'}
+[0.351836] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.h\n'}
+[0.351974] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__type_support.h\n'}
+[0.352189] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__struct.h\n'}
+[0.352386] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/library_path.sh\n'}
+[0.352635] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/library_path.dsv\n'}
+[0.352735] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_generator_c.so\n'}
+[0.352844] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces\n'}
+[0.352917] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg\n'}
+[0.353029] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail\n'}
+[0.353120] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__rosidl_typesupport_fastrtps_c.h\n'}
+[0.353192] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__rosidl_typesupport_fastrtps_c.h\n'}
+[0.353265] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.353339] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv\n'}
+[0.353541] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail\n'}
+[0.353614] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__rosidl_typesupport_fastrtps_c.h\n'}
+[0.353703] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[0.353774] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces\n'}
+[0.353844] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg\n'}
+[0.353932] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.354003] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail\n'}
+[0.354089] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__type_support.c\n'}
+[0.354179] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__rosidl_typesupport_introspection_c.h\n'}
+[0.354290] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__type_support.c\n'}
+[0.354365] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__rosidl_typesupport_introspection_c.h\n'}
+[0.354509] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv\n'}
+[0.354599] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail\n'}
+[0.354703] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__rosidl_typesupport_introspection_c.h\n'}
+[0.354778] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__type_support.c\n'}
+[0.354894] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[0.354968] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_c.so\n'}
+[0.355042] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces\n'}
+[0.355116] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg\n'}
+[0.355264] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.355336] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/hardware_status.hpp\n'}
+[0.355469] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail\n'}
+[0.355566] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__type_support.hpp\n'}
+[0.355655] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__builder.hpp\n'}
+[0.355725] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__struct.hpp\n'}
+[0.355794] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__type_support.hpp\n'}
+[0.355887] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__traits.hpp\n'}
+[0.355972] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__struct.hpp\n'}
+[0.356063] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__builder.hpp\n'}
+[0.356152] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__traits.hpp\n'}
+[0.356230] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/custom_string.hpp\n'}
+[0.356301] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv\n'}
+[0.356371] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail\n'}
+[0.356505] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__type_support.hpp\n'}
+[0.356595] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__struct.hpp\n'}
+[0.356667] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__traits.hpp\n'}
+[0.356738] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__builder.hpp\n'}
+[0.356815] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/sumar_dos_flotantes.hpp\n'}
+[0.356885] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces\n'}
+[0.356955] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg\n'}
+[0.357040] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail\n'}
+[0.357107] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.357174] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.357241] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/dds_fastrtps\n'}
+[0.357308] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.357375] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv\n'}
+[0.357522] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail\n'}
+[0.357590] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.357686] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/dds_fastrtps\n'}
+[0.357755] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.357823] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces\n'}
+[0.357889] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg\n'}
+[0.357963] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail\n'}
+[0.358030] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__type_support.cpp\n'}
+[0.358098] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__type_support.cpp\n'}
+[0.358165] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.358232] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.358300] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv\n'}
+[0.358367] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail\n'}
+[0.358511] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__type_support.cpp\n'}
+[0.358581] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.358648] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[0.358715] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_cpp.so\n'}
+[0.358782] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/pythonpath.sh\n'}
+[0.358848] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/pythonpath.dsv\n'}
+[0.358921] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces-0.0.0-py3.10.egg-info\n'}
+[0.358988] (robx7_interfaces) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[0.359055] (robx7_interfaces) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[0.359122] (robx7_interfaces) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[0.359188] (robx7_interfaces) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[0.359254] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces\n'}
+[0.359321] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/__init__.py\n'}
+[0.359431] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.359528] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.359597] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.359665] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg\n'}
+[0.359732] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg/_hardware_status_s.c\n'}
+[0.359812] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg/_custom_string.py\n'}
+[0.359880] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg/_custom_string_s.c\n'}
+[0.359948] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg/__init__.py\n'}
+[0.360015] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg/_hardware_status.py\n'}
+[0.360082] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.360148] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv\n'}
+[0.360214] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv/__init__.py\n'}
+[0.360281] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv/_sumar_dos_flotantes_s.c\n'}
+[0.360348] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv/_sumar_dos_flotantes.py\n'}
+[0.360514] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[0.360585] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.360653] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/librobx7_interfaces__rosidl_generator_py.so\n'}
+[0.388979] (robx7_interfaces) StdoutLine: {'line': b"Listing '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces'...\n"}
+[0.389189] (robx7_interfaces) StdoutLine: {'line': b"Listing '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg'...\n"}
+[0.389311] (robx7_interfaces) StdoutLine: {'line': b"Listing '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv'...\n"}
+[0.393111] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.393450] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.393778] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.394160] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_generator_py.so\n'}
+[0.394376] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/ament_index/resource_index/rust_packages/robx7_interfaces\n'}
+[0.394772] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust\n'}
+[0.395021] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/build.rs\n'}
+[0.395147] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src\n'}
+[0.395320] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/lib.rs\n'}
+[0.395509] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/srv.rs\n'}
+[0.395633] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/msg\n'}
+[0.395738] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/msg/rmw.rs\n'}
+[0.395810] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/srv\n'}
+[0.395882] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/srv/rmw.rs\n'}
+[0.395986] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/msg.rs\n'}
+[0.396074] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/Cargo.toml\n'}
+[0.396179] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/msg/HardwareStatus.idl\n'}
+[0.396270] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/msg/CustomString.idl\n'}
+[0.396371] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/srv/SumarDosFlotantes.idl\n'}
+[0.396536] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/msg/HardwareStatus.msg\n'}
+[0.396610] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/msg/CustomString.msg\n'}
+[0.396683] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/srv/SumarDosFlotantes.srv\n'}
+[0.396755] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/srv/SumarDosFlotantes_Request.msg\n'}
+[0.396864] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/srv/SumarDosFlotantes_Response.msg\n'}
+[0.396976] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/ament_index/resource_index/package_run_dependencies/robx7_interfaces\n'}
+[0.397076] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/ament_index/resource_index/parent_prefix_path/robx7_interfaces\n'}
+[0.397179] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/ament_prefix_path.sh\n'}
+[0.397332] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/ament_prefix_path.dsv\n'}
+[0.397498] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/path.sh\n'}
+[0.397622] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/path.dsv\n'}
+[0.397709] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/local_setup.bash\n'}
+[0.397787] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/local_setup.sh\n'}
+[0.397887] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/local_setup.zsh\n'}
+[0.398002] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/local_setup.dsv\n'}
+[0.398149] (robx7_interfaces) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/package.dsv\n'}
+[0.398230] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/ament_index/resource_index/packages/robx7_interfaces\n'}
+[0.398311] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_generator_cExport.cmake\n'}
+[0.398385] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[0.398542] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.398604] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[0.398665] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.398725] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[0.398787] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[0.398847] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[0.398908] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_generator_cppExport.cmake\n'}
+[0.398976] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.399037] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[0.399097] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.399196] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[0.399263] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[0.399330] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[0.399435] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_generator_pyExport.cmake\n'}
+[0.399528] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[0.399595] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[0.399661] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.399785] (-) TimerEvent: {}
+[0.399885] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.400064] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.400534] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.400810] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.400967] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.402001] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[0.402361] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfacesConfig.cmake\n'}
+[0.402781] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfacesConfig-version.cmake\n'}
+[0.402952] (robx7_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/package.xml\n'}
+[0.403126] (robx7_interfaces) CommandEnded: {'returncode': 0}
+[0.425090] (robx7_interfaces) JobEnded: {'identifier': 'robx7_interfaces', 'rc': 0}
+[0.426544] (cpp_example) JobStarted: {'identifier': 'cpp_example'}
+[0.433097] (cpp_example) JobProgress: {'identifier': 'cpp_example', 'progress': 'cmake'}
+[0.433771] (cpp_example) JobProgress: {'identifier': 'cpp_example', 'progress': 'build'}
+[0.434533] (cpp_example) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/juan-pablo/ros2_ws/build/cpp_example', '--', '-j16', '-l16'], 'cwd': '/home/juan-pablo/ros2_ws/build/cpp_example', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'juan-pablo'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/juan-pablo/ros2_ws/install/robx7_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/juan-pablo'), ('OLDPWD', '/home/juan-pablo/ros2_ws/src/robx7_interfaces'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1874'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'juan-pablo'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'juan-pablo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SSD-ROBOTICA:@/tmp/.ICE-unix/1808,unix/SSD-ROBOTICA:/tmp/.ICE-unix/1808'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/a873802f_bdbf_4527_b1a5_e68d0bf93b45'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.DJGCW3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.154'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install/robx7_interfaces:/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/cpp_example:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/juan-pablo/ros2_ws/build/cpp_example'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages:/home/juan-pablo/ros2_ws/install/python_example/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install/robx7_interfaces:/home/juan-pablo/ros2_ws/install/cpp_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble')]), 'shell': False}
+[0.453772] (cpp_example) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.499880] (-) TimerEvent: {}
+[0.559295] (cpp_example) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.582057] (cpp_example) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.584309] (cpp_example) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.589389] (cpp_example) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.597147] (cpp_example) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.599984] (-) TimerEvent: {}
+[0.603516] (python_example) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/python_example', 'build', '--build-base', '/home/juan-pablo/ros2_ws/build/python_example/build', 'install', '--record', '/home/juan-pablo/ros2_ws/build/python_example/install.log', '--install-scripts', '$base/lib/python_example', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/juan-pablo/ros2_ws/src/python_example', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'juan-pablo', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/juan-pablo', 'OLDPWD': '/home/juan-pablo/ros2_ws/src/robx7_interfaces', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1874', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/juan-pablo/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'juan-pablo', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'juan-pablo', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/SSD-ROBOTICA:@/tmp/.ICE-unix/1808,unix/SSD-ROBOTICA:/tmp/.ICE-unix/1808', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/a873802f_bdbf_4527_b1a5_e68d0bf93b45', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.DJGCW3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.154', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/cpp_example:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/juan-pablo/ros2_ws/build/python_example', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/juan-pablo/ros2_ws/build/python_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/juan-pablo/ros2_ws/install/python_example/lib/python3.10/site-packages:/home/juan-pablo/ros2_ws/install/python_example/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/juan-pablo/ros2_ws/install/cpp_example'}, 'shell': False}
+[0.609205] (cpp_example) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.637337] (cpp_example) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.638656] (cpp_example) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.700119] (-) TimerEvent: {}
+[0.714419] (cpp_example) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.759610] (cpp_example) StdoutLine: {'line': b'-- Found example_interfaces: 0.9.3 (/opt/ros/humble/share/example_interfaces/cmake)\n'}
+[0.791898] (cpp_example) StdoutLine: {'line': b'-- Found robx7_interfaces: 0.0.0 (/home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake)\n'}
+[0.800215] (-) TimerEvent: {}
+[0.808518] (python_example) StdoutLine: {'line': b'running egg_info\n'}
+[0.809302] (python_example) StdoutLine: {'line': b'writing ../../build/python_example/python_example.egg-info/PKG-INFO\n'}
+[0.809714] (python_example) StdoutLine: {'line': b'writing dependency_links to ../../build/python_example/python_example.egg-info/dependency_links.txt\n'}
+[0.810121] (python_example) StdoutLine: {'line': b'writing entry points to ../../build/python_example/python_example.egg-info/entry_points.txt\n'}
+[0.810363] (python_example) StdoutLine: {'line': b'writing requirements to ../../build/python_example/python_example.egg-info/requires.txt\n'}
+[0.810604] (python_example) StdoutLine: {'line': b'writing top-level names to ../../build/python_example/python_example.egg-info/top_level.txt\n'}
+[0.812276] (python_example) StdoutLine: {'line': b"reading manifest file '../../build/python_example/python_example.egg-info/SOURCES.txt'\n"}
+[0.813225] (python_example) StdoutLine: {'line': b"writing manifest file '../../build/python_example/python_example.egg-info/SOURCES.txt'\n"}
+[0.813690] (python_example) StdoutLine: {'line': b'running build\n'}
+[0.813902] (python_example) StdoutLine: {'line': b'running build_py\n'}
+[0.814169] (python_example) StdoutLine: {'line': b'running install\n'}
+[0.814407] (python_example) StdoutLine: {'line': b'running install_lib\n'}
+[0.815412] (python_example) StdoutLine: {'line': b'running install_data\n'}
+[0.815740] (python_example) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.817786] (python_example) StdoutLine: {'line': b"removing '/home/juan-pablo/ros2_ws/install/python_example/lib/python3.10/site-packages/python_example-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[0.818298] (python_example) StdoutLine: {'line': b'Copying ../../build/python_example/python_example.egg-info to /home/juan-pablo/ros2_ws/install/python_example/lib/python3.10/site-packages/python_example-0.0.0-py3.10.egg-info\n'}
+[0.819439] (python_example) StdoutLine: {'line': b'running install_scripts\n'}
+[0.836275] (python_example) StdoutLine: {'line': b'Installing test_node script to /home/juan-pablo/ros2_ws/install/python_example/lib/python_example\n'}
+[0.836867] (python_example) StdoutLine: {'line': b"writing list of installed files to '/home/juan-pablo/ros2_ws/build/python_example/install.log'\n"}
+[0.854107] (python_example) CommandEnded: {'returncode': 0}
+[0.861568] (python_example) JobEnded: {'identifier': 'python_example', 'rc': 0}
+[0.864752] (cpp_example) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.894199] (cpp_example) StdoutLine: {'line': b'-- Generating done\n'}
+[0.900319] (-) TimerEvent: {}
+[0.906796] (cpp_example) StdoutLine: {'line': b'-- Build files have been written to: /home/juan-pablo/ros2_ws/build/cpp_example\n'}
+[0.930167] (cpp_example) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target service_client\x1b[0m\n'}
+[0.930514] (cpp_example) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target test_node\x1b[0m\n'}
+[0.930727] (cpp_example) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target example_publisher\x1b[0m\n'}
+[0.930953] (cpp_example) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target service_server\x1b[0m\n'}
+[0.933147] (cpp_example) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target example_subscriber\x1b[0m\n'}
+[0.941666] (cpp_example) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding CXX object CMakeFiles/custom_publisher_cpp.dir/src/custom_publisher.cpp.o\x1b[0m\n'}
+[0.942875] (cpp_example) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding CXX object CMakeFiles/custom_client_cpp.dir/src/custom_service_client.cpp.o\x1b[0m\n'}
+[0.945773] (cpp_example) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/custom_subscriber_cpp.dir/src/custom_subscriber.cpp.o\x1b[0m\n'}
+[0.947751] (cpp_example) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/custom_server_cpp.dir/src/custom_service_server.cpp.o\x1b[0m\n'}
+[0.996317] (cpp_example) StdoutLine: {'line': b'[ 33%] Built target test_node\n'}
+[0.997795] (cpp_example) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/service_client.dir/src/example_service_client.cpp.o\x1b[0m\n'}
+[0.998153] (cpp_example) StdoutLine: {'line': b'[ 50%] Built target example_subscriber\n'}
+[0.998373] (cpp_example) StdoutLine: {'line': b'[ 61%] Built target example_publisher\n'}
+[1.000062] (cpp_example) StdoutLine: {'line': b'[ 72%] Built target service_server\n'}
+[1.000448] (-) TimerEvent: {}
+[1.100777] (-) TimerEvent: {}
+[1.201133] (-) TimerEvent: {}
+[1.301730] (-) TimerEvent: {}
+[1.402354] (-) TimerEvent: {}
+[1.503050] (-) TimerEvent: {}
+[1.603442] (-) TimerEvent: {}
+[1.703774] (-) TimerEvent: {}
+[1.804444] (-) TimerEvent: {}
+[1.905106] (-) TimerEvent: {}
+[2.005451] (-) TimerEvent: {}
+[2.105802] (-) TimerEvent: {}
+[2.206166] (-) TimerEvent: {}
+[2.306564] (-) TimerEvent: {}
+[2.406910] (-) TimerEvent: {}
+[2.507269] (-) TimerEvent: {}
+[2.607652] (-) TimerEvent: {}
+[2.708032] (-) TimerEvent: {}
+[2.808438] (-) TimerEvent: {}
+[2.908821] (-) TimerEvent: {}
+[3.009199] (-) TimerEvent: {}
+[3.109591] (-) TimerEvent: {}
+[3.209968] (-) TimerEvent: {}
+[3.310341] (-) TimerEvent: {}
+[3.410766] (-) TimerEvent: {}
+[3.511150] (-) TimerEvent: {}
+[3.611541] (-) TimerEvent: {}
+[3.711912] (-) TimerEvent: {}
+[3.812302] (-) TimerEvent: {}
+[3.912717] (-) TimerEvent: {}
+[4.013125] (-) TimerEvent: {}
+[4.113548] (-) TimerEvent: {}
+[4.213917] (-) TimerEvent: {}
+[4.314310] (-) TimerEvent: {}
+[4.414730] (-) TimerEvent: {}
+[4.515130] (-) TimerEvent: {}
+[4.615538] (-) TimerEvent: {}
+[4.715935] (-) TimerEvent: {}
+[4.816326] (-) TimerEvent: {}
+[4.916755] (-) TimerEvent: {}
+[5.017110] (-) TimerEvent: {}
+[5.117525] (-) TimerEvent: {}
+[5.217900] (-) TimerEvent: {}
+[5.318301] (-) TimerEvent: {}
+[5.398710] (cpp_example) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX executable custom_server_cpp\x1b[0m\n'}
+[5.418517] (-) TimerEvent: {}
+[5.496717] (cpp_example) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable service_client\x1b[0m\n'}
+[5.508464] (cpp_example) StdoutLine: {'line': b'[ 88%] \x1b[32m\x1b[1mLinking CXX executable custom_client_cpp\x1b[0m\n'}
+[5.518615] (-) TimerEvent: {}
+[5.618901] (-) TimerEvent: {}
+[5.719222] (-) TimerEvent: {}
+[5.819509] (-) TimerEvent: {}
+[5.919812] (-) TimerEvent: {}
+[6.020121] (-) TimerEvent: {}
+[6.043904] (cpp_example) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking CXX executable custom_publisher_cpp\x1b[0m\n'}
+[6.120240] (-) TimerEvent: {}
+[6.130939] (cpp_example) StdoutLine: {'line': b'[ 94%] Built target custom_server_cpp\n'}
+[6.134230] (cpp_example) StdoutLine: {'line': b'[ 94%] Built target custom_client_cpp\n'}
+[6.140449] (cpp_example) StdoutLine: {'line': b'[ 94%] Built target service_client\n'}
+[6.207475] (cpp_example) StdoutLine: {'line': b'[ 94%] Built target custom_publisher_cpp\n'}
+[6.220320] (-) TimerEvent: {}
+[6.320615] (-) TimerEvent: {}
+[6.420911] (-) TimerEvent: {}
+[6.521274] (-) TimerEvent: {}
+[6.621624] (-) TimerEvent: {}
+[6.721921] (-) TimerEvent: {}
+[6.822219] (-) TimerEvent: {}
+[6.922562] (-) TimerEvent: {}
+[7.022904] (-) TimerEvent: {}
+[7.123197] (-) TimerEvent: {}
+[7.223495] (-) TimerEvent: {}
+[7.323791] (-) TimerEvent: {}
+[7.424120] (-) TimerEvent: {}
+[7.524445] (-) TimerEvent: {}
+[7.624780] (-) TimerEvent: {}
+[7.725114] (-) TimerEvent: {}
+[7.825440] (-) TimerEvent: {}
+[7.925737] (-) TimerEvent: {}
+[8.026045] (-) TimerEvent: {}
+[8.126343] (-) TimerEvent: {}
+[8.226669] (-) TimerEvent: {}
+[8.326988] (-) TimerEvent: {}
+[8.427284] (-) TimerEvent: {}
+[8.527612] (-) TimerEvent: {}
+[8.627960] (-) TimerEvent: {}
+[8.728269] (-) TimerEvent: {}
+[8.828608] (-) TimerEvent: {}
+[8.928948] (-) TimerEvent: {}
+[8.935126] (cpp_example) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable custom_subscriber_cpp\x1b[0m\n'}
+[9.029070] (-) TimerEvent: {}
+[9.129373] (-) TimerEvent: {}
+[9.193351] (cpp_example) StdoutLine: {'line': b'[100%] Built target custom_subscriber_cpp\n'}
+[9.202119] (cpp_example) CommandEnded: {'returncode': 0}
+[9.203226] (cpp_example) JobProgress: {'identifier': 'cpp_example', 'progress': 'install'}
+[9.203652] (cpp_example) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/juan-pablo/ros2_ws/build/cpp_example'], 'cwd': '/home/juan-pablo/ros2_ws/build/cpp_example', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'juan-pablo'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/juan-pablo/ros2_ws/install/robx7_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/juan-pablo'), ('OLDPWD', '/home/juan-pablo/ros2_ws/src/robx7_interfaces'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1874'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'juan-pablo'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'juan-pablo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SSD-ROBOTICA:@/tmp/.ICE-unix/1808,unix/SSD-ROBOTICA:/tmp/.ICE-unix/1808'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/a873802f_bdbf_4527_b1a5_e68d0bf93b45'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.DJGCW3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.154'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install/robx7_interfaces:/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/cpp_example:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/juan-pablo/ros2_ws/build/cpp_example'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages:/home/juan-pablo/ros2_ws/install/python_example/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/juan-pablo/ros2_ws/install/robx7_interfaces:/home/juan-pablo/ros2_ws/install/cpp_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble')]), 'shell': False}
+[9.209780] (cpp_example) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.210069] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/test_node\n'}
+[9.211235] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_publisher\n'}
+[9.212136] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_subscriber\n'}
+[9.215848] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_client\n'}
+[9.216890] (cpp_example) StdoutLine: {'line': b'-- Set runtime path of "/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_client" to ""\n'}
+[9.217366] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_server\n'}
+[9.217729] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/custom_publisher_cpp\n'}
+[9.218782] (cpp_example) StdoutLine: {'line': b'-- Set runtime path of "/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/custom_publisher_cpp" to ""\n'}
+[9.219044] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/custom_subscriber_cpp\n'}
+[9.222157] (cpp_example) StdoutLine: {'line': b'-- Set runtime path of "/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/custom_subscriber_cpp" to ""\n'}
+[9.222326] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/custom_client_cpp\n'}
+[9.223155] (cpp_example) StdoutLine: {'line': b'-- Set runtime path of "/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/custom_client_cpp" to ""\n'}
+[9.223348] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/custom_server_cpp\n'}
+[9.224250] (cpp_example) StdoutLine: {'line': b'-- Set runtime path of "/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/custom_server_cpp" to ""\n'}
+[9.224526] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/package_run_dependencies/cpp_example\n'}
+[9.224752] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/parent_prefix_path/cpp_example\n'}
+[9.225101] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/ament_prefix_path.sh\n'}
+[9.225339] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/ament_prefix_path.dsv\n'}
+[9.225523] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/path.sh\n'}
+[9.225642] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/path.dsv\n'}
+[9.225823] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.bash\n'}
+[9.225948] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.sh\n'}
+[9.226028] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.zsh\n'}
+[9.226104] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.dsv\n'}
+[9.226179] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/package.dsv\n'}
+[9.226300] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/packages/cpp_example\n'}
+[9.226422] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/cmake/cpp_exampleConfig.cmake\n'}
+[9.226532] (cpp_example) StdoutLine: {'line': b'-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/cmake/cpp_exampleConfig-version.cmake\n'}
+[9.226603] (cpp_example) StdoutLine: {'line': b'-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/package.xml\n'}
+[9.228214] (cpp_example) CommandEnded: {'returncode': 0}
+[9.229467] (-) TimerEvent: {}
+[9.242021] (cpp_example) JobEnded: {'identifier': 'cpp_example', 'rc': 0}
+[9.243174] (-) EventReactorShutdown: {}

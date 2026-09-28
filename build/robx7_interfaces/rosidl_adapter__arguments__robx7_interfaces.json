@@ -1,0 +1,8 @@
+{
+  "package_name": "robx7_interfaces",
+  "non_idl_tuples": [
+    "/home/juan-pablo/ros2_ws/src/robx7_interfaces:msg/HardwareStatus.msg",
+    "/home/juan-pablo/ros2_ws/src/robx7_interfaces:msg/CustomString.msg",
+    "/home/juan-pablo/ros2_ws/src/robx7_interfaces:srv/SumarDosFlotantes.srv"
+  ]
+}

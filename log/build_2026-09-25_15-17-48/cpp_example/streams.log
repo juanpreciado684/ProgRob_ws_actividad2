@@ -1,0 +1,21 @@
+[0.009s] Invoking command in '/home/juan-pablo/ros2_ws/build/cpp_example': AMENT_PREFIX_PATH=/home/juan-pablo/ros2_ws/install/robx7_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/juan-pablo/ros2_ws/install/robx7_interfaces:/home/juan-pablo/ros2_ws/install/cpp_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble LD_LIBRARY_PATH=/home/juan-pablo/ros2_ws/install/robx7_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/cpp_example -- -j16 -l16
+[0.070s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.187s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.231s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.233s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.238s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.247s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.258s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.311s] -- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.313s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.426s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.553s] -- Found example_interfaces: 0.9.3 (/opt/ros/humble/share/example_interfaces/cmake)
+[0.618s] -- Found robx7_interfaces: 0.0.0 (/home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake)
+[0.630s] [31mCMake Error at CMakeLists.txt:43 (install):
+[0.630s]   install TARGETS given target "test_node_cpp" which does not exist.
+[0.630s] 
+[0.630s] [0m
+[0.685s] -- Configuring incomplete, errors occurred!
+[0.685s] See also "/home/juan-pablo/ros2_ws/build/cpp_example/CMakeFiles/CMakeOutput.log".
+[0.692s] gmake: *** [Makefile:431: cmake_check_build_system] Error 1
+[0.695s] Invoked command in '/home/juan-pablo/ros2_ws/build/cpp_example' returned '2': AMENT_PREFIX_PATH=/home/juan-pablo/ros2_ws/install/robx7_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/juan-pablo/ros2_ws/install/robx7_interfaces:/home/juan-pablo/ros2_ws/install/cpp_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble LD_LIBRARY_PATH=/home/juan-pablo/ros2_ws/install/robx7_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/cpp_example -- -j16 -l16

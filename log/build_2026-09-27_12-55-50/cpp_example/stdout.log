@@ -1,0 +1,38 @@
+[  9%] Built target custom_server_cpp
+[ 18%] Built target custom_publisher_cpp
+[ 27%] Built target service_client
+[ 36%] Built target example_publisher
+[ 45%] Built target example_subscriber
+[ 54%] Built target service_server
+[ 63%] Built target test_node
+[ 72%] Built target custom_subscriber_cpp
+[ 81%] Built target subscriber_homework_cpp
+[ 90%] Built target custom_client_cpp
+[100%] Built target publisher_homework_cpp
+-- Install configuration: ""
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/test_node
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_publisher
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_subscriber
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_client
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/service_server
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/custom_publisher_cpp
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/custom_subscriber_cpp
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/custom_client_cpp
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/custom_server_cpp
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/publisher_homework_cpp
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/subscriber_homework_cpp
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/package_run_dependencies/cpp_example
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/parent_prefix_path/cpp_example
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/ament_prefix_path.sh
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/path.sh
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/path.dsv
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.bash
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.sh
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.zsh
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/local_setup.dsv
+-- Installing: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/package.dsv
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/packages/cpp_example
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/cmake/cpp_exampleConfig.cmake
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/cmake/cpp_exampleConfig-version.cmake
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/package.xml

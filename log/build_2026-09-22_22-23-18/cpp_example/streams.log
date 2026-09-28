@@ -1,0 +1,75 @@
+[0.013s] Invoking command in '/home/juan-pablo/ros2_ws/build/cpp_example': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/cpp_example -- -j16 -l16
+[0.204s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.390s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.437s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.441s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.454s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.490s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.521s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.591s] -- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.595s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.702s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.829s] -- Found example_interfaces: 0.9.3 (/opt/ros/humble/share/example_interfaces/cmake)
+[0.972s] -- Configuring done
+[1.119s] -- Generating done
+[1.127s] -- Build files have been written to: /home/juan-pablo/ros2_ws/build/cpp_example
+[1.282s] [35m[1mConsolidate compiler generated dependencies of target test_node[0m
+[1.283s] [35m[1mConsolidate compiler generated dependencies of target example_publisher[0m
+[1.283s] [35m[1mConsolidate compiler generated dependencies of target service_client[0m
+[1.283s] [35m[1mConsolidate compiler generated dependencies of target service_server[0m
+[1.291s] [ 10%] [32mBuilding CXX object CMakeFiles/example_subscriber.dir/src/example_subscriber.cpp.o[0m
+[1.407s] [ 30%] Built target test_node
+[1.500s] [ 60%] [32mBuilding CXX object CMakeFiles/example_publisher.dir/src/example_publisher.cpp.o[0m
+[1.501s] [ 60%] [32mBuilding CXX object CMakeFiles/service_server.dir/src/example_service_server.cpp.o[0m
+[1.501s] [ 60%] [32mBuilding CXX object CMakeFiles/service_client.dir/src/example_service_client.cpp.o[0m
+[1.515s] [ 70%] [32m[1mLinking CXX executable example_subscriber[0m
+[2.007s] /usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+[2.007s] (.text+0x1b): undefined reference to `main'
+[2.009s] collect2: error: ld returned 1 exit status
+[2.011s] gmake[2]: *** [CMakeFiles/example_subscriber.dir/build.make:159: example_subscriber] Error 1
+[2.011s] gmake[1]: *** [CMakeFiles/Makefile2:197: CMakeFiles/example_subscriber.dir/all] Error 2
+[2.011s] gmake[1]: *** Waiting for unfinished jobs....
+[4.781s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[4.781s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.781s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.781s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.782s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.782s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.782s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.782s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.782s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.782s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.782s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.782s]                  from [01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:1[m[K:
+[4.782s] [01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:[m[K In member function ‘[01m[Kvoid ServiceServerCpp::callbackAddTwoInts(std::shared_ptr<example_interfaces::srv::AddTwoInts_Request_<std::allocator<void> > >, std::shared_ptr<example_interfaces::srv::AddTwoInts_Response_<std::allocator<void> > >)[m[K’:
+[4.782s] [01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:27:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kint[m[K’
+[4.782s]    19 |                          ([01;31m[Kint[m[K) response->sum);
+[4.782s]       |                           [01;31m[K^~~[m[K
+[4.782s] [01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:19:30:[m[K [01;31m[Kerror: [m[Kexpression cannot be used as a function
+[4.783s]    19 |                          (int[01;31m[K)[m[K response->sum);
+[4.783s]       |                              [01;31m[K^[m[K
+[4.795s] [01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[4.795s] [01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:33:34:[m[K [01;31m[Kerror: [m[K‘[01m[KSubscriberCpp[m[K’ was not declared in this scope
+[4.795s]    33 |     auto node = std::make_shared<[01;31m[KSubscriberCpp[m[K>();
+[4.795s]       |                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[4.795s] [01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:33:48:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmake_shared<<expression error> >()[m[K’
+[4.795s]    33 |     auto node = [01;31m[Kstd::make_shared<SubscriberCpp>()[m[K;
+[4.795s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[4.796s] In file included from [01m[K/usr/include/c++/11/memory:77[m[K,
+[4.796s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+[4.797s]                  from [01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:1[m[K:
+[4.797s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<_Tp> std::make_shared(_Args&& ...)[m[K’
+[4.797s]   875 |     [01;36m[Kmake_shared[m[K(_Args&&... __args)
+[4.797s]       |     [01;36m[K^~~~~~~~~~~[m[K
+[4.797s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[4.797s] [01m[K/home/juan-pablo/ros2_ws/src/cpp_example/src/example_service_server.cpp:33:48:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[4.797s]    33 |     auto node = [01;31m[Kstd::make_shared<SubscriberCpp>()[m[K;
+[4.797s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[5.401s] gmake[2]: *** [CMakeFiles/service_server.dir/build.make:76: CMakeFiles/service_server.dir/src/example_service_server.cpp.o] Error 1
+[5.402s] gmake[1]: *** [CMakeFiles/Makefile2:249: CMakeFiles/service_server.dir/all] Error 2
+[6.015s] [ 80%] [32m[1mLinking CXX executable service_client[0m
+[6.415s] [ 80%] Built target service_client
+[6.709s] [ 90%] [32m[1mLinking CXX executable example_publisher[0m
+[6.841s] [ 90%] Built target example_publisher
+[6.842s] gmake: *** [Makefile:146: all] Error 2
+[6.844s] Invoked command in '/home/juan-pablo/ros2_ws/build/cpp_example' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/cpp_example -- -j16 -l16
