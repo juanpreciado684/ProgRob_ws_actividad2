@@ -1,0 +1,22 @@
+[0.301s] Invoking command in '/home/juan-pablo/ros2_ws/build/robx7_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/py_example:/opt/ros/humble /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/robx7_description -- -j16 -l16
+[0.336s] Invoked command in '/home/juan-pablo/ros2_ws/build/robx7_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/py_example:/opt/ros/humble /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/robx7_description -- -j16 -l16
+[0.346s] Invoking command in '/home/juan-pablo/ros2_ws/build/robx7_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/py_example:/opt/ros/humble /usr/bin/cmake --install /home/juan-pablo/ros2_ws/build/robx7_description
+[0.355s] -- Install configuration: ""
+[0.355s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/urdf
+[0.356s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/urdf/robx7.urdf
+[0.356s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/ament_index/resource_index/package_run_dependencies/robx7_description
+[0.356s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/ament_index/resource_index/parent_prefix_path/robx7_description
+[0.356s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/environment/ament_prefix_path.sh
+[0.356s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/environment/ament_prefix_path.dsv
+[0.356s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/environment/path.sh
+[0.357s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/environment/path.dsv
+[0.357s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/local_setup.bash
+[0.357s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/local_setup.sh
+[0.357s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/local_setup.zsh
+[0.357s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/local_setup.dsv
+[0.358s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/package.dsv
+[0.359s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/ament_index/resource_index/packages/robx7_description
+[0.359s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/cmake/robx7_descriptionConfig.cmake
+[0.360s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/cmake/robx7_descriptionConfig-version.cmake
+[0.360s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/package.xml
+[0.361s] Invoked command in '/home/juan-pablo/ros2_ws/build/robx7_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/py_example:/opt/ros/humble /usr/bin/cmake --install /home/juan-pablo/ros2_ws/build/robx7_description

@@ -11,6 +11,8 @@
 /home/juan-pablo/ros2_ws/build/cpp_example/CMakeFiles/custom_client_cpp.dir
 /home/juan-pablo/ros2_ws/build/cpp_example/CMakeFiles/publisher_homework_cpp.dir
 /home/juan-pablo/ros2_ws/build/cpp_example/CMakeFiles/subscriber_homework_cpp.dir
+/home/juan-pablo/ros2_ws/build/cpp_example/CMakeFiles/number_publisher_cpp.dir
+/home/juan-pablo/ros2_ws/build/cpp_example/CMakeFiles/example_client_cpp.dir
 /home/juan-pablo/ros2_ws/build/cpp_example/CMakeFiles/test.dir
 /home/juan-pablo/ros2_ws/build/cpp_example/CMakeFiles/edit_cache.dir
 /home/juan-pablo/ros2_ws/build/cpp_example/CMakeFiles/rebuild_cache.dir

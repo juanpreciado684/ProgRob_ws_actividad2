@@ -72,11 +72,13 @@ robx7_interfaces__py/CMakeFiles/robx7_interfaces__py: rosidl_generator_py/robx7_
 robx7_interfaces__py/CMakeFiles/robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/msg/_hardware_status.py
 robx7_interfaces__py/CMakeFiles/robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/msg/_custom_string.py
 robx7_interfaces__py/CMakeFiles/robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/srv/_sumar_dos_flotantes.py
+robx7_interfaces__py/CMakeFiles/robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/srv/_check_system.py
 robx7_interfaces__py/CMakeFiles/robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/msg/__init__.py
 robx7_interfaces__py/CMakeFiles/robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/srv/__init__.py
 robx7_interfaces__py/CMakeFiles/robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/msg/_hardware_status_s.c
 robx7_interfaces__py/CMakeFiles/robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/msg/_custom_string_s.c
 robx7_interfaces__py/CMakeFiles/robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/srv/_sumar_dos_flotantes_s.c
+robx7_interfaces__py/CMakeFiles/robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/srv/_check_system_s.c
 
 rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/lib/rosidl_generator_py/rosidl_generator_py
 rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_py/__init__.py
@@ -94,6 +96,7 @@ rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_f
 rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/robx7_interfaces/msg/HardwareStatus.idl
 rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/robx7_interfaces/msg/CustomString.idl
 rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/robx7_interfaces/srv/SumarDosFlotantes.idl
+rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/robx7_interfaces/srv/CheckSystem.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/juan-pablo/ros2_ws/build/robx7_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Python code for ROS interfaces"
 	cd /home/juan-pablo/ros2_ws/build/robx7_interfaces/robx7_interfaces__py && /usr/bin/python3 /opt/ros/humble/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py --generator-arguments-file /home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_generator_py__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
 
@@ -112,6 +115,9 @@ rosidl_generator_py/robx7_interfaces/msg/_custom_string.py: rosidl_generator_py/
 rosidl_generator_py/robx7_interfaces/srv/_sumar_dos_flotantes.py: rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robx7_interfaces/srv/_sumar_dos_flotantes.py
 
+rosidl_generator_py/robx7_interfaces/srv/_check_system.py: rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robx7_interfaces/srv/_check_system.py
+
 rosidl_generator_py/robx7_interfaces/msg/__init__.py: rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robx7_interfaces/msg/__init__.py
 
@@ -127,6 +133,9 @@ rosidl_generator_py/robx7_interfaces/msg/_custom_string_s.c: rosidl_generator_py
 rosidl_generator_py/robx7_interfaces/srv/_sumar_dos_flotantes_s.c: rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robx7_interfaces/srv/_sumar_dos_flotantes_s.c
 
+rosidl_generator_py/robx7_interfaces/srv/_check_system_s.c: rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robx7_interfaces/srv/_check_system_s.c
+
 robx7_interfaces__py: robx7_interfaces__py/CMakeFiles/robx7_interfaces__py
 robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_c.c
 robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
@@ -137,6 +146,8 @@ robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/msg/_custom_string_s.
 robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/msg/_hardware_status.py
 robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/msg/_hardware_status_s.c
 robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/srv/__init__.py
+robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/srv/_check_system.py
+robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/srv/_check_system_s.c
 robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/srv/_sumar_dos_flotantes.py
 robx7_interfaces__py: rosidl_generator_py/robx7_interfaces/srv/_sumar_dos_flotantes_s.c
 robx7_interfaces__py: robx7_interfaces__py/CMakeFiles/robx7_interfaces__py.dir/build.make

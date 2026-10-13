@@ -1,5 +1,8 @@
 [console_scripts]
+hardware_emulator = py_example.hardware_emulator:main
+monitor_node = py_example.monitor_node:main
+operator_node = py_example.operator_node:main
 py_publisher_homework = py_example.py_publisher_homework:main
 py_subscriber_homework = py_example.py_subscriber_homework:main
-test_node = python_example.test_node:main
+test_node = py_example.test_node:main
 

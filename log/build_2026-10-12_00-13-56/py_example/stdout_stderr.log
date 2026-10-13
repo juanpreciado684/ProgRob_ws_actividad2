@@ -1,0 +1,35 @@
+running egg_info
+writing ../../build/py_example/py_example.egg-info/PKG-INFO
+writing dependency_links to ../../build/py_example/py_example.egg-info/dependency_links.txt
+writing entry points to ../../build/py_example/py_example.egg-info/entry_points.txt
+writing requirements to ../../build/py_example/py_example.egg-info/requires.txt
+writing top-level names to ../../build/py_example/py_example.egg-info/top_level.txt
+reading manifest file '../../build/py_example/py_example.egg-info/SOURCES.txt'
+writing manifest file '../../build/py_example/py_example.egg-info/SOURCES.txt'
+running build
+running build_py
+copying py_example/monitor_node.py -> /home/juan-pablo/ros2_ws/build/py_example/build/lib/py_example
+copying py_example/hardware_emulator.py -> /home/juan-pablo/ros2_ws/build/py_example/build/lib/py_example
+copying py_example/operator_node.py -> /home/juan-pablo/ros2_ws/build/py_example/build/lib/py_example
+running install
+running install_lib
+copying /home/juan-pablo/ros2_ws/build/py_example/build/lib/py_example/monitor_node.py -> /home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages/py_example
+copying /home/juan-pablo/ros2_ws/build/py_example/build/lib/py_example/hardware_emulator.py -> /home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages/py_example
+copying /home/juan-pablo/ros2_ws/build/py_example/build/lib/py_example/operator_node.py -> /home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages/py_example
+byte-compiling /home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages/py_example/monitor_node.py to monitor_node.cpython-310.pyc
+byte-compiling /home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages/py_example/hardware_emulator.py to hardware_emulator.cpython-310.pyc
+byte-compiling /home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages/py_example/operator_node.py to operator_node.cpython-310.pyc
+running install_data
+copying package.xml -> /home/juan-pablo/ros2_ws/install/py_example/share/py_example
+creating /home/juan-pablo/ros2_ws/install/py_example/share/py_example/launch
+running install_egg_info
+removing '/home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages/py_example-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/py_example/py_example.egg-info to /home/juan-pablo/ros2_ws/install/py_example/lib/python3.10/site-packages/py_example-0.0.0-py3.10.egg-info
+running install_scripts
+Installing hardware_emulator script to /home/juan-pablo/ros2_ws/install/py_example/lib/py_example
+Installing monitor_node script to /home/juan-pablo/ros2_ws/install/py_example/lib/py_example
+Installing operator_node script to /home/juan-pablo/ros2_ws/install/py_example/lib/py_example
+Installing py_publisher_homework script to /home/juan-pablo/ros2_ws/install/py_example/lib/py_example
+Installing py_subscriber_homework script to /home/juan-pablo/ros2_ws/install/py_example/lib/py_example
+Installing test_node script to /home/juan-pablo/ros2_ws/install/py_example/lib/py_example
+writing list of installed files to '/home/juan-pablo/ros2_ws/build/py_example/install.log'

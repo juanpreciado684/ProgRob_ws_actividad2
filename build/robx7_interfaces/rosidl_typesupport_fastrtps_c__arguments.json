@@ -5,7 +5,8 @@
   "idl_tuples": [
     "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:msg/HardwareStatus.idl",
     "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:msg/CustomString.idl",
-    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:srv/SumarDosFlotantes.idl"
+    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:srv/SumarDosFlotantes.idl",
+    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:srv/CheckSystem.idl"
   ],
   "target_dependencies": [
     "/opt/ros/humble/lib/rosidl_typesupport_fastrtps_c/rosidl_typesupport_fastrtps_c",
@@ -18,6 +19,7 @@
     "/opt/ros/humble/share/rosidl_typesupport_fastrtps_c/resource/srv__type_support_c.cpp.em",
     "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/msg/HardwareStatus.idl",
     "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/msg/CustomString.idl",
-    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/srv/SumarDosFlotantes.idl"
+    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/srv/SumarDosFlotantes.idl",
+    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/srv/CheckSystem.idl"
   ]
 }

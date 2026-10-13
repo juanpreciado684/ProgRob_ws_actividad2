@@ -85,6 +85,7 @@ rosidl_generator_c/robx7_interfaces/msg/hardware_status.h: /opt/ros/humble/share
 rosidl_generator_c/robx7_interfaces/msg/hardware_status.h: rosidl_adapter/robx7_interfaces/msg/HardwareStatus.idl
 rosidl_generator_c/robx7_interfaces/msg/hardware_status.h: rosidl_adapter/robx7_interfaces/msg/CustomString.idl
 rosidl_generator_c/robx7_interfaces/msg/hardware_status.h: rosidl_adapter/robx7_interfaces/srv/SumarDosFlotantes.idl
+rosidl_generator_c/robx7_interfaces/msg/hardware_status.h: rosidl_adapter/robx7_interfaces/srv/CheckSystem.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/juan-pablo/ros2_ws/build/robx7_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C code for ROS interfaces"
 	/usr/bin/python3 /opt/ros/humble/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c --generator-arguments-file /home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_generator_c__arguments.json
 
@@ -121,6 +122,18 @@ rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__struct.h: ro
 rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__type_support.h: rosidl_generator_c/robx7_interfaces/msg/hardware_status.h
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__type_support.h
 
+rosidl_generator_c/robx7_interfaces/srv/check_system.h: rosidl_generator_c/robx7_interfaces/msg/hardware_status.h
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/robx7_interfaces/srv/check_system.h
+
+rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.h: rosidl_generator_c/robx7_interfaces/msg/hardware_status.h
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.h
+
+rosidl_generator_c/robx7_interfaces/srv/detail/check_system__struct.h: rosidl_generator_c/robx7_interfaces/msg/hardware_status.h
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/robx7_interfaces/srv/detail/check_system__struct.h
+
+rosidl_generator_c/robx7_interfaces/srv/detail/check_system__type_support.h: rosidl_generator_c/robx7_interfaces/msg/hardware_status.h
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/robx7_interfaces/srv/detail/check_system__type_support.h
+
 rosidl_generator_c/robx7_interfaces/msg/detail/hardware_status__functions.c: rosidl_generator_c/robx7_interfaces/msg/hardware_status.h
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/robx7_interfaces/msg/detail/hardware_status__functions.c
 
@@ -129,6 +142,9 @@ rosidl_generator_c/robx7_interfaces/msg/detail/custom_string__functions.c: rosid
 
 rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.c: rosidl_generator_c/robx7_interfaces/msg/hardware_status.h
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.c
+
+rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c: rosidl_generator_c/robx7_interfaces/msg/hardware_status.h
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c
 
 CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/msg/detail/hardware_status__functions.c.o: CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/flags.make
 CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/msg/detail/hardware_status__functions.c.o: rosidl_generator_c/robx7_interfaces/msg/detail/hardware_status__functions.c
@@ -172,11 +188,26 @@ CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_int
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.c.s"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.c -o CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.c.s
 
+CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.o: CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/flags.make
+CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.o: rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c
+CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.o: CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/juan-pablo/ros2_ws/build/robx7_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.o -MF CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.o.d -o CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.o -c /home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c
+
+CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c > CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.i
+
+CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c -o CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.s
+
 # Object files for target robx7_interfaces__rosidl_generator_c
 robx7_interfaces__rosidl_generator_c_OBJECTS = \
 "CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/msg/detail/hardware_status__functions.c.o" \
 "CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/msg/detail/custom_string__functions.c.o" \
-"CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.c.o"
+"CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.c.o" \
+"CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.o"
 
 # External object files for target robx7_interfaces__rosidl_generator_c
 robx7_interfaces__rosidl_generator_c_EXTERNAL_OBJECTS =
@@ -184,11 +215,12 @@ robx7_interfaces__rosidl_generator_c_EXTERNAL_OBJECTS =
 librobx7_interfaces__rosidl_generator_c.so: CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/msg/detail/hardware_status__functions.c.o
 librobx7_interfaces__rosidl_generator_c.so: CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/msg/detail/custom_string__functions.c.o
 librobx7_interfaces__rosidl_generator_c.so: CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.c.o
+librobx7_interfaces__rosidl_generator_c.so: CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.o
 librobx7_interfaces__rosidl_generator_c.so: CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/build.make
 librobx7_interfaces__rosidl_generator_c.so: /opt/ros/humble/lib/librosidl_runtime_c.so
 librobx7_interfaces__rosidl_generator_c.so: /opt/ros/humble/lib/librcutils.so
 librobx7_interfaces__rosidl_generator_c.so: CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/juan-pablo/ros2_ws/build/robx7_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking C shared library librobx7_interfaces__rosidl_generator_c.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/juan-pablo/ros2_ws/build/robx7_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking C shared library librobx7_interfaces__rosidl_generator_c.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -209,6 +241,11 @@ CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/depend: rosidl_generator_c/r
 CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/depend: rosidl_generator_c/robx7_interfaces/msg/detail/hardware_status__struct.h
 CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/depend: rosidl_generator_c/robx7_interfaces/msg/detail/hardware_status__type_support.h
 CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/depend: rosidl_generator_c/robx7_interfaces/msg/hardware_status.h
+CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/depend: rosidl_generator_c/robx7_interfaces/srv/check_system.h
+CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/depend: rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c
+CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/depend: rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.h
+CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/depend: rosidl_generator_c/robx7_interfaces/srv/detail/check_system__struct.h
+CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/depend: rosidl_generator_c/robx7_interfaces/srv/detail/check_system__type_support.h
 CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/depend: rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.c
 CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/depend: rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.h
 CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/depend: rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__struct.h

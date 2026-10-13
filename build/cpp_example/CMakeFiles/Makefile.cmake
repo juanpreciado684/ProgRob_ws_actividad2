@@ -733,4 +733,6 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/custom_client_cpp.dir/DependInfo.cmake"
   "CMakeFiles/publisher_homework_cpp.dir/DependInfo.cmake"
   "CMakeFiles/subscriber_homework_cpp.dir/DependInfo.cmake"
+  "CMakeFiles/number_publisher_cpp.dir/DependInfo.cmake"
+  "CMakeFiles/example_client_cpp.dir/DependInfo.cmake"
   )

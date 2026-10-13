@@ -71,6 +71,9 @@ CMakeFiles/robx7_interfaces: /home/juan-pablo/ros2_ws/src/robx7_interfaces/msg/C
 CMakeFiles/robx7_interfaces: /home/juan-pablo/ros2_ws/src/robx7_interfaces/srv/SumarDosFlotantes.srv
 CMakeFiles/robx7_interfaces: rosidl_cmake/srv/SumarDosFlotantes_Request.msg
 CMakeFiles/robx7_interfaces: rosidl_cmake/srv/SumarDosFlotantes_Response.msg
+CMakeFiles/robx7_interfaces: /home/juan-pablo/ros2_ws/src/robx7_interfaces/srv/CheckSystem.srv
+CMakeFiles/robx7_interfaces: rosidl_cmake/srv/CheckSystem_Request.msg
+CMakeFiles/robx7_interfaces: rosidl_cmake/srv/CheckSystem_Response.msg
 
 robx7_interfaces: CMakeFiles/robx7_interfaces
 robx7_interfaces: CMakeFiles/robx7_interfaces.dir/build.make

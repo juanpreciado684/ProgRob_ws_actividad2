@@ -4,7 +4,7 @@
   <name>robx7_interfaces</name>
   <version>0.0.0</version>
   <description>TODO: Package description</description>
-  <maintainer email="angelignacio7991@gmail.com">angel</maintainer>
+  <maintainer email="juan-pablo@email.com">juan-pablo</maintainer>
   <license>TODO: License declaration</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>

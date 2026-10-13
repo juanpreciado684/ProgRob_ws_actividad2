@@ -1,6 +1,6 @@
 set(_AMENT_PACKAGE_NAME "robx7_interfaces")
 set(robx7_interfaces_VERSION "0.0.0")
-set(robx7_interfaces_MAINTAINER "angel <angelignacio7991@gmail.com>")
+set(robx7_interfaces_MAINTAINER "juan-pablo <juan-pablo@email.com>")
 set(robx7_interfaces_BUILD_DEPENDS "rosidl_default_generators")
 set(robx7_interfaces_BUILDTOOL_DEPENDS "ament_cmake")
 set(robx7_interfaces_BUILD_EXPORT_DEPENDS )

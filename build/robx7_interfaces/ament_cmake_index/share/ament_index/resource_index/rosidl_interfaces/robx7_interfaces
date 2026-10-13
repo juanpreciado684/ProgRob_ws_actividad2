@@ -2,6 +2,10 @@ msg/CustomString.idl
 msg/CustomString.msg
 msg/HardwareStatus.idl
 msg/HardwareStatus.msg
+srv/CheckSystem.idl
+srv/CheckSystem.srv
+srv/CheckSystem_Request.msg
+srv/CheckSystem_Response.msg
 srv/SumarDosFlotantes.idl
 srv/SumarDosFlotantes.srv
 srv/SumarDosFlotantes_Request.msg

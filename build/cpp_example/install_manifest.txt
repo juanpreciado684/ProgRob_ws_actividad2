@@ -9,6 +9,8 @@
 /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/custom_server_cpp
 /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/publisher_homework_cpp
 /home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/subscriber_homework_cpp
+/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/number_publisher_cpp
+/home/juan-pablo/ros2_ws/install/cpp_example/lib/cpp_example/example_client_cpp
 /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/package_run_dependencies/cpp_example
 /home/juan-pablo/ros2_ws/install/cpp_example/share/ament_index/resource_index/parent_prefix_path/cpp_example
 /home/juan-pablo/ros2_ws/install/cpp_example/share/cpp_example/environment/ament_prefix_path.sh

@@ -340,6 +340,32 @@ subscriber_homework_cpp/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/subscriber_homework_cpp.dir/build.make CMakeFiles/subscriber_homework_cpp.dir/build
 .PHONY : subscriber_homework_cpp/fast
 
+#=============================================================================
+# Target rules for targets named number_publisher_cpp
+
+# Build rule for target.
+number_publisher_cpp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 number_publisher_cpp
+.PHONY : number_publisher_cpp
+
+# fast build rule for target.
+number_publisher_cpp/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/number_publisher_cpp.dir/build.make CMakeFiles/number_publisher_cpp.dir/build
+.PHONY : number_publisher_cpp/fast
+
+#=============================================================================
+# Target rules for targets named example_client_cpp
+
+# Build rule for target.
+example_client_cpp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 example_client_cpp
+.PHONY : example_client_cpp
+
+# fast build rule for target.
+example_client_cpp/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/example_client_cpp.dir/build.make CMakeFiles/example_client_cpp.dir/build
+.PHONY : example_client_cpp/fast
+
 src/custom_publisher.o: src/custom_publisher.cpp.o
 .PHONY : src/custom_publisher.o
 
@@ -435,6 +461,30 @@ src/custom_subscriber.s: src/custom_subscriber.cpp.s
 src/custom_subscriber.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/custom_subscriber_cpp.dir/build.make CMakeFiles/custom_subscriber_cpp.dir/src/custom_subscriber.cpp.s
 .PHONY : src/custom_subscriber.cpp.s
+
+src/example_client.o: src/example_client.cpp.o
+.PHONY : src/example_client.o
+
+# target to build an object file
+src/example_client.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/example_client_cpp.dir/build.make CMakeFiles/example_client_cpp.dir/src/example_client.cpp.o
+.PHONY : src/example_client.cpp.o
+
+src/example_client.i: src/example_client.cpp.i
+.PHONY : src/example_client.i
+
+# target to preprocess a source file
+src/example_client.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/example_client_cpp.dir/build.make CMakeFiles/example_client_cpp.dir/src/example_client.cpp.i
+.PHONY : src/example_client.cpp.i
+
+src/example_client.s: src/example_client.cpp.s
+.PHONY : src/example_client.s
+
+# target to generate assembly for a file
+src/example_client.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/example_client_cpp.dir/build.make CMakeFiles/example_client_cpp.dir/src/example_client.cpp.s
+.PHONY : src/example_client.cpp.s
 
 src/example_publisher.o: src/example_publisher.cpp.o
 .PHONY : src/example_publisher.o
@@ -532,6 +582,30 @@ src/example_subscriber.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/example_subscriber.dir/build.make CMakeFiles/example_subscriber.dir/src/example_subscriber.cpp.s
 .PHONY : src/example_subscriber.cpp.s
 
+src/number_publisher.o: src/number_publisher.cpp.o
+.PHONY : src/number_publisher.o
+
+# target to build an object file
+src/number_publisher.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/number_publisher_cpp.dir/build.make CMakeFiles/number_publisher_cpp.dir/src/number_publisher.cpp.o
+.PHONY : src/number_publisher.cpp.o
+
+src/number_publisher.i: src/number_publisher.cpp.i
+.PHONY : src/number_publisher.i
+
+# target to preprocess a source file
+src/number_publisher.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/number_publisher_cpp.dir/build.make CMakeFiles/number_publisher_cpp.dir/src/number_publisher.cpp.i
+.PHONY : src/number_publisher.cpp.i
+
+src/number_publisher.s: src/number_publisher.cpp.s
+.PHONY : src/number_publisher.s
+
+# target to generate assembly for a file
+src/number_publisher.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/number_publisher_cpp.dir/build.make CMakeFiles/number_publisher_cpp.dir/src/number_publisher.cpp.s
+.PHONY : src/number_publisher.cpp.s
+
 src/publisher_homework.o: src/publisher_homework.cpp.o
 .PHONY : src/publisher_homework.o
 
@@ -623,8 +697,10 @@ help:
 	@echo "... custom_publisher_cpp"
 	@echo "... custom_server_cpp"
 	@echo "... custom_subscriber_cpp"
+	@echo "... example_client_cpp"
 	@echo "... example_publisher"
 	@echo "... example_subscriber"
+	@echo "... number_publisher_cpp"
 	@echo "... publisher_homework_cpp"
 	@echo "... service_client"
 	@echo "... service_server"
@@ -642,6 +718,9 @@ help:
 	@echo "... src/custom_subscriber.o"
 	@echo "... src/custom_subscriber.i"
 	@echo "... src/custom_subscriber.s"
+	@echo "... src/example_client.o"
+	@echo "... src/example_client.i"
+	@echo "... src/example_client.s"
 	@echo "... src/example_publisher.o"
 	@echo "... src/example_publisher.i"
 	@echo "... src/example_publisher.s"
@@ -654,6 +733,9 @@ help:
 	@echo "... src/example_subscriber.o"
 	@echo "... src/example_subscriber.i"
 	@echo "... src/example_subscriber.s"
+	@echo "... src/number_publisher.o"
+	@echo "... src/number_publisher.i"
+	@echo "... src/number_publisher.s"
 	@echo "... src/publisher_homework.o"
 	@echo "... src/publisher_homework.i"
 	@echo "... src/publisher_homework.s"

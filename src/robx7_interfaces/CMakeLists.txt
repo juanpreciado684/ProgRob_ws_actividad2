@@ -13,6 +13,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
 "msg/HardwareStatus.msg"
 "msg/CustomString.msg"
 "srv/SumarDosFlotantes.srv"
+"srv/CheckSystem.srv"
 )
 
 ament_export_dependencies(rosidl_default_runtime)

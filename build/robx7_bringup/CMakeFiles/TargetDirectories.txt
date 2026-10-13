@@ -1,0 +1,9 @@
+/home/juan-pablo/ros2_ws/build/robx7_bringup/CMakeFiles/uninstall.dir
+/home/juan-pablo/ros2_ws/build/robx7_bringup/CMakeFiles/robx7_bringup_uninstall.dir
+/home/juan-pablo/ros2_ws/build/robx7_bringup/CMakeFiles/test.dir
+/home/juan-pablo/ros2_ws/build/robx7_bringup/CMakeFiles/edit_cache.dir
+/home/juan-pablo/ros2_ws/build/robx7_bringup/CMakeFiles/rebuild_cache.dir
+/home/juan-pablo/ros2_ws/build/robx7_bringup/CMakeFiles/list_install_components.dir
+/home/juan-pablo/ros2_ws/build/robx7_bringup/CMakeFiles/install.dir
+/home/juan-pablo/ros2_ws/build/robx7_bringup/CMakeFiles/install/local.dir
+/home/juan-pablo/ros2_ws/build/robx7_bringup/CMakeFiles/install/strip.dir

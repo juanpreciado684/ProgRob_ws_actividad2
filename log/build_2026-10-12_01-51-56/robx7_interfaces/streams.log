@@ -1,0 +1,338 @@
+[0.012s] Invoking command in '/home/juan-pablo/ros2_ws/build/robx7_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/py_example:/opt/ros/humble /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/robx7_interfaces -- -j16 -l16
+[0.033s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.145s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.147s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.149s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.172s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.411s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.551s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.743s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.760s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.778s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.778s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.778s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.840s] -- Configuring done
+[0.868s] -- Generating done
+[0.878s] -- Build files have been written to: /home/juan-pablo/ros2_ws/build/robx7_interfaces
+[0.899s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.908s] [  3%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[0.908s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.917s] [  5%] Built target ament_cmake_python_copy_robx7_interfaces
+[1.177s] running egg_info
+[1.178s] writing robx7_interfaces.egg-info/PKG-INFO
+[1.178s] writing dependency_links to robx7_interfaces.egg-info/dependency_links.txt
+[1.179s] writing top-level names to robx7_interfaces.egg-info/top_level.txt
+[1.181s] reading manifest file 'robx7_interfaces.egg-info/SOURCES.txt'
+[1.182s] writing manifest file 'robx7_interfaces.egg-info/SOURCES.txt'
+[1.207s] [  5%] Built target ament_cmake_python_build_robx7_interfaces_egg
+[1.228s] [  5%] Built target robx7_interfaces__rs
+[1.381s] [  5%] Built target robx7_interfaces__cpp
+[1.390s] [35m[1mConsolidate compiler generated dependencies of target robx7_interfaces__rosidl_generator_c[0m
+[1.391s] [  8%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.391s] [  8%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.391s] [ 10%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.403s] [ 16%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/msg/detail/custom_string__functions.c.o[0m
+[1.403s] [ 16%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/msg/detail/hardware_status__functions.c.o[0m
+[1.403s] [ 16%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.c.o[0m
+[1.404s] [ 17%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robx7_interfaces/srv/detail/check_system__functions.c.o[0m
+[2.199s] [ 19%] [32m[1mLinking C shared library librobx7_interfaces__rosidl_generator_c.so[0m
+[2.233s] [ 19%] Built target robx7_interfaces__rosidl_generator_c
+[2.243s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.244s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.244s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.284s] [35m[1mConsolidate compiler generated dependencies of target robx7_interfaces__rosidl_typesupport_cpp[0m
+[2.299s] [ 28%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robx7_interfaces/msg/hardware_status__type_support.cpp.o[0m
+[2.300s] [ 28%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robx7_interfaces/msg/custom_string__type_support.cpp.o[0m
+[2.300s] [ 30%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robx7_interfaces/srv/sumar_dos_flotantes__type_support.cpp.o[0m
+[2.304s] [ 32%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robx7_interfaces/srv/check_system__type_support.cpp.o[0m
+[2.399s] [35m[1mConsolidate compiler generated dependencies of target robx7_interfaces__rosidl_typesupport_introspection_cpp[0m
+[2.415s] [ 33%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robx7_interfaces/srv/detail/sumar_dos_flotantes__type_support.cpp.o[0m
+[2.418s] [ 37%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robx7_interfaces/msg/detail/hardware_status__type_support.cpp.o[0m
+[2.418s] [ 37%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robx7_interfaces/msg/detail/custom_string__type_support.cpp.o[0m
+[2.419s] [ 39%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robx7_interfaces/srv/detail/check_system__type_support.cpp.o[0m
+[2.489s] [35m[1mConsolidate compiler generated dependencies of target robx7_interfaces__rosidl_typesupport_fastrtps_cpp[0m
+[2.510s] [ 41%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robx7_interfaces/msg/detail/dds_fastrtps/hardware_status__type_support.cpp.o[0m
+[2.512s] [ 42%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robx7_interfaces/srv/detail/dds_fastrtps/sumar_dos_flotantes__type_support.cpp.o[0m
+[2.513s] [ 44%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robx7_interfaces/msg/detail/dds_fastrtps/custom_string__type_support.cpp.o[0m
+[2.513s] [ 46%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robx7_interfaces/srv/detail/dds_fastrtps/check_system__type_support.cpp.o[0m
+[2.806s] [35m[1mConsolidate compiler generated dependencies of target robx7_interfaces__rosidl_typesupport_c[0m
+[2.823s] [ 48%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robx7_interfaces/msg/hardware_status__type_support.cpp.o[0m
+[2.824s] [ 50%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robx7_interfaces/srv/check_system__type_support.cpp.o[0m
+[2.824s] [ 51%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robx7_interfaces/msg/custom_string__type_support.cpp.o[0m
+[2.825s] [ 53%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robx7_interfaces/srv/sumar_dos_flotantes__type_support.cpp.o[0m
+[2.847s] [ 55%] [32m[1mLinking CXX shared library librobx7_interfaces__rosidl_typesupport_cpp.so[0m
+[2.878s] [ 57%] [32m[1mLinking CXX shared library librobx7_interfaces__rosidl_typesupport_c.so[0m
+[2.899s] [ 57%] Built target robx7_interfaces__rosidl_typesupport_cpp
+[2.928s] [ 57%] Built target robx7_interfaces__rosidl_typesupport_c
+[3.014s] [35m[1mConsolidate compiler generated dependencies of target robx7_interfaces__rosidl_typesupport_introspection_c[0m
+[3.031s] [ 58%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robx7_interfaces/msg/detail/hardware_status__type_support.c.o[0m
+[3.044s] [ 60%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__type_support.c.o[0m
+[3.044s] [ 64%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robx7_interfaces/srv/detail/check_system__type_support.c.o[0m
+[3.044s] [ 64%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robx7_interfaces/msg/detail/custom_string__type_support.c.o[0m
+[3.046s] [35m[1mConsolidate compiler generated dependencies of target robx7_interfaces__rosidl_typesupport_fastrtps_c[0m
+[3.073s] [ 66%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robx7_interfaces/msg/detail/custom_string__type_support_c.cpp.o[0m
+[3.074s] [ 67%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robx7_interfaces/msg/detail/hardware_status__type_support_c.cpp.o[0m
+[3.074s] [ 69%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robx7_interfaces/srv/detail/sumar_dos_flotantes__type_support_c.cpp.o[0m
+[3.074s] [ 71%] [32mBuilding CXX object CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robx7_interfaces/srv/detail/check_system__type_support_c.cpp.o[0m
+[3.332s] [ 73%] [32m[1mLinking C shared library librobx7_interfaces__rosidl_typesupport_introspection_c.so[0m
+[3.335s] [ 75%] [32m[1mLinking CXX shared library librobx7_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[3.336s] [ 76%] [32m[1mLinking CXX shared library librobx7_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[3.382s] [ 76%] Built target robx7_interfaces__rosidl_typesupport_introspection_c
+[3.436s] [ 76%] Built target robx7_interfaces__rosidl_typesupport_introspection_cpp
+[3.449s] [ 76%] Built target robx7_interfaces__rosidl_typesupport_fastrtps_cpp
+[3.666s] [ 78%] [32m[1mLinking CXX shared library librobx7_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[3.728s] [ 78%] Built target robx7_interfaces__rosidl_typesupport_fastrtps_c
+[3.747s] [ 78%] Built target robx7_interfaces
+[3.767s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[4.353s] [ 80%] Built target robx7_interfaces__py
+[4.360s] [35m[1mConsolidate compiler generated dependencies of target robx7_interfaces__rosidl_generator_py[0m
+[4.372s] [ 83%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robx7_interfaces/msg/_custom_string_s.c.o[0m
+[4.372s] [ 83%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robx7_interfaces/msg/_hardware_status_s.c.o[0m
+[4.372s] [ 85%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robx7_interfaces/srv/_sumar_dos_flotantes_s.c.o[0m
+[4.372s] [ 87%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robx7_interfaces/srv/_check_system_s.c.o[0m
+[5.171s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/robx7_interfaces/librobx7_interfaces__rosidl_generator_py.so[0m
+[5.201s] [ 89%] Built target robx7_interfaces__rosidl_generator_py
+[5.210s] [35m[1mConsolidate compiler generated dependencies of target robx7_interfaces__rosidl_typesupport_c__pyext[0m
+[5.210s] [35m[1mConsolidate compiler generated dependencies of target robx7_interfaces__rosidl_typesupport_fastrtps_c__pyext[0m
+[5.210s] [35m[1mConsolidate compiler generated dependencies of target robx7_interfaces__rosidl_typesupport_introspection_c__pyext[0m
+[5.222s] [ 94%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[5.222s] [ 94%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.222s] [ 94%] [32mBuilding C object CMakeFiles/robx7_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.320s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.320s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.324s] [100%] [32m[1mLinking C shared library rosidl_generator_py/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.350s] [100%] Built target robx7_interfaces__rosidl_typesupport_introspection_c__pyext
+[5.350s] [100%] Built target robx7_interfaces__rosidl_typesupport_c__pyext
+[5.354s] [100%] Built target robx7_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[5.363s] Invoked command in '/home/juan-pablo/ros2_ws/build/robx7_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/py_example:/opt/ros/humble /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/robx7_interfaces -- -j16 -l16
+[5.364s] Invoking command in '/home/juan-pablo/ros2_ws/build/robx7_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/py_example:/opt/ros/humble /usr/bin/cmake --install /home/juan-pablo/ros2_ws/build/robx7_interfaces
+[5.373s] -- Install configuration: ""
+[5.373s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/ament_index/resource_index/rosidl_interfaces/robx7_interfaces
+[5.374s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces
+[5.374s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg
+[5.374s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/rosidl_generator_c__visibility_control.h
+[5.374s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail
+[5.374s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__functions.c
+[5.374s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__struct.h
+[5.374s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__functions.h
+[5.374s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__struct.h
+[5.375s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__functions.h
+[5.375s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__type_support.h
+[5.375s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__functions.c
+[5.375s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__type_support.h
+[5.375s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/hardware_status.h
+[5.375s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/custom_string.h
+[5.375s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv
+[5.375s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/sumar_dos_flotantes.h
+[5.375s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/check_system.h
+[5.375s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail
+[5.375s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.c
+[5.376s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__functions.h
+[5.376s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__functions.h
+[5.376s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__type_support.h
+[5.376s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__type_support.h
+[5.376s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__functions.c
+[5.376s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__struct.h
+[5.376s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__struct.h
+[5.376s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/library_path.sh
+[5.376s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/library_path.dsv
+[5.377s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_generator_c.so
+[5.377s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_generator_c.so" to ""
+[5.377s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces
+[5.377s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg
+[5.377s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail
+[5.377s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__rosidl_typesupport_fastrtps_c.h
+[5.378s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__rosidl_typesupport_fastrtps_c.h
+[5.378s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[5.378s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv
+[5.378s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail
+[5.378s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__rosidl_typesupport_fastrtps_c.h
+[5.378s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__rosidl_typesupport_fastrtps_c.h
+[5.378s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_fastrtps_c.so
+[5.378s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[5.378s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces
+[5.378s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg
+[5.378s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[5.379s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail
+[5.379s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__type_support.c
+[5.379s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__rosidl_typesupport_introspection_c.h
+[5.379s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__type_support.c
+[5.379s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__rosidl_typesupport_introspection_c.h
+[5.379s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv
+[5.379s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail
+[5.379s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__rosidl_typesupport_introspection_c.h
+[5.379s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__type_support.c
+[5.379s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__type_support.c
+[5.379s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__rosidl_typesupport_introspection_c.h
+[5.380s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_introspection_c.so
+[5.380s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[5.380s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_c.so
+[5.380s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_c.so" to ""
+[5.381s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces
+[5.381s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg
+[5.381s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[5.381s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/hardware_status.hpp
+[5.381s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail
+[5.381s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__type_support.hpp
+[5.381s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__builder.hpp
+[5.381s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__struct.hpp
+[5.382s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__type_support.hpp
+[5.382s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__traits.hpp
+[5.382s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__struct.hpp
+[5.382s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__builder.hpp
+[5.382s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__traits.hpp
+[5.382s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/custom_string.hpp
+[5.382s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv
+[5.382s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/check_system.hpp
+[5.382s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail
+[5.382s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__type_support.hpp
+[5.382s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__struct.hpp
+[5.382s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__traits.hpp
+[5.383s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__builder.hpp
+[5.383s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__traits.hpp
+[5.383s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__struct.hpp
+[5.383s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__builder.hpp
+[5.383s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__type_support.hpp
+[5.383s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/sumar_dos_flotantes.hpp
+[5.383s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces
+[5.383s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg
+[5.383s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail
+[5.383s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__rosidl_typesupport_fastrtps_cpp.hpp
+[5.383s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__rosidl_typesupport_fastrtps_cpp.hpp
+[5.384s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/dds_fastrtps
+[5.384s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[5.384s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv
+[5.384s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail
+[5.384s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__rosidl_typesupport_fastrtps_cpp.hpp
+[5.384s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__rosidl_typesupport_fastrtps_cpp.hpp
+[5.384s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/dds_fastrtps
+[5.384s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[5.384s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[5.384s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces
+[5.385s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg
+[5.385s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail
+[5.385s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__type_support.cpp
+[5.385s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__type_support.cpp
+[5.385s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/custom_string__rosidl_typesupport_introspection_cpp.hpp
+[5.385s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/msg/detail/hardware_status__rosidl_typesupport_introspection_cpp.hpp
+[5.385s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv
+[5.385s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail
+[5.385s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__type_support.cpp
+[5.385s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__type_support.cpp
+[5.385s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/sumar_dos_flotantes__rosidl_typesupport_introspection_cpp.hpp
+[5.385s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/include/robx7_interfaces/robx7_interfaces/srv/detail/check_system__rosidl_typesupport_introspection_cpp.hpp
+[5.386s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_introspection_cpp.so
+[5.386s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[5.386s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_cpp.so
+[5.386s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_typesupport_cpp.so" to ""
+[5.387s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/pythonpath.sh
+[5.387s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/pythonpath.dsv
+[5.387s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces-0.0.0-py3.10.egg-info
+[5.387s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[5.387s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[5.387s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[5.387s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[5.387s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces
+[5.387s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/__init__.py
+[5.387s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.387s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[5.388s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.388s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg
+[5.388s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg/_hardware_status_s.c
+[5.388s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg/_custom_string.py
+[5.388s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg/_custom_string_s.c
+[5.388s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg/__init__.py
+[5.388s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg/_hardware_status.py
+[5.388s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.388s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv
+[5.388s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv/__init__.py
+[5.388s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv/_sumar_dos_flotantes_s.c
+[5.389s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv/_check_system_s.c
+[5.389s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv/_check_system.py
+[5.389s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv/_sumar_dos_flotantes.py
+[5.389s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_c.c
+[5.389s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/_robx7_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[5.389s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/librobx7_interfaces__rosidl_generator_py.so
+[5.422s] Listing '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces'...
+[5.422s] Compiling '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/__init__.py'...
+[5.422s] Listing '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg'...
+[5.422s] Compiling '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg/__init__.py'...
+[5.422s] Compiling '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg/_custom_string.py'...
+[5.422s] Compiling '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/msg/_hardware_status.py'...
+[5.422s] Listing '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv'...
+[5.422s] Compiling '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv/__init__.py'...
+[5.422s] Compiling '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv/_check_system.py'...
+[5.422s] Compiling '/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/srv/_sumar_dos_flotantes.py'...
+[5.426s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.426s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[5.426s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[5.427s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[5.427s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.427s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/robx7_interfaces/local/lib/python3.10/dist-packages/robx7_interfaces/robx7_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[5.427s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_generator_py.so
+[5.428s] -- Set runtime path of "/home/juan-pablo/ros2_ws/install/robx7_interfaces/lib/librobx7_interfaces__rosidl_generator_py.so" to ""
+[5.428s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/ament_index/resource_index/rust_packages/robx7_interfaces
+[5.428s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust
+[5.428s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/build.rs
+[5.428s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src
+[5.428s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/lib.rs
+[5.428s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/srv.rs
+[5.428s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/msg
+[5.428s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/msg/rmw.rs
+[5.429s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/srv
+[5.429s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/srv/rmw.rs
+[5.429s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/src/msg.rs
+[5.429s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/rust/Cargo.toml
+[5.429s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/msg/HardwareStatus.idl
+[5.429s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/msg/CustomString.idl
+[5.429s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/srv/SumarDosFlotantes.idl
+[5.429s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/srv/CheckSystem.idl
+[5.429s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/msg/HardwareStatus.msg
+[5.429s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/msg/CustomString.msg
+[5.429s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/srv/SumarDosFlotantes.srv
+[5.429s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/srv/SumarDosFlotantes_Request.msg
+[5.429s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/srv/SumarDosFlotantes_Response.msg
+[5.429s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/srv/CheckSystem.srv
+[5.430s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/srv/CheckSystem_Request.msg
+[5.430s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/srv/CheckSystem_Response.msg
+[5.430s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/ament_index/resource_index/package_run_dependencies/robx7_interfaces
+[5.430s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/ament_index/resource_index/parent_prefix_path/robx7_interfaces
+[5.430s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/ament_prefix_path.sh
+[5.430s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/ament_prefix_path.dsv
+[5.430s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/path.sh
+[5.430s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/environment/path.dsv
+[5.430s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/local_setup.bash
+[5.430s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/local_setup.sh
+[5.430s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/local_setup.zsh
+[5.431s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/local_setup.dsv
+[5.431s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/package.dsv
+[5.431s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/ament_index/resource_index/packages/robx7_interfaces
+[5.431s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_generator_cExport.cmake
+[5.431s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_generator_cExport-noconfig.cmake
+[5.431s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[5.431s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.431s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[5.431s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.431s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_cExport.cmake
+[5.431s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[5.431s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_generator_cppExport.cmake
+[5.432s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.432s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.432s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[5.432s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.432s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_cppExport.cmake
+[5.432s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[5.432s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_generator_pyExport.cmake
+[5.432s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/export_robx7_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[5.432s] -- Installing: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/rosidl_cmake-extras.cmake
+[5.432s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.432s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[5.432s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[5.432s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.432s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.433s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.433s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[5.433s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfacesConfig.cmake
+[5.433s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/cmake/robx7_interfacesConfig-version.cmake
+[5.433s] -- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/package.xml
+[5.435s] Invoked command in '/home/juan-pablo/ros2_ws/build/robx7_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/python_example:/home/juan-pablo/ros2_ws/install/py_example:/opt/ros/humble /usr/bin/cmake --install /home/juan-pablo/ros2_ws/build/robx7_interfaces

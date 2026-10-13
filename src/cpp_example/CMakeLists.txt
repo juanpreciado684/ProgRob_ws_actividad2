@@ -29,6 +29,9 @@ add_executable(custom_server_cpp src/custom_service_server.cpp)
 add_executable(custom_client_cpp src/custom_service_client.cpp)
 add_executable(publisher_homework_cpp src/publisher_homework.cpp)
 add_executable(subscriber_homework_cpp src/subscriber_homework.cpp)
+add_executable(number_publisher_cpp src/number_publisher.cpp)
+add_executable(example_client_cpp src/example_client.cpp)
+
 
 # 3. Vincular las dependencias al ejecutable
 ament_target_dependencies(test_node rclcpp)
@@ -42,6 +45,8 @@ ament_target_dependencies(custom_server_cpp rclcpp robx7_interfaces)
 ament_target_dependencies(custom_client_cpp rclcpp robx7_interfaces)
 ament_target_dependencies(publisher_homework_cpp rclcpp std_msgs)
 ament_target_dependencies(subscriber_homework_cpp rclcpp std_msgs)
+ament_target_dependencies(number_publisher_cpp rclcpp std_msgs)
+ament_target_dependencies(example_client_cpp rclcpp example_interfaces)
 
 # 4. Instalar el ejecutable 
 install(TARGETS
@@ -56,6 +61,8 @@ install(TARGETS
   custom_server_cpp
   publisher_homework_cpp
   subscriber_homework_cpp
+  number_publisher_cpp
+  example_client_cpp
   
   DESTINATION lib/${PROJECT_NAME}
 )

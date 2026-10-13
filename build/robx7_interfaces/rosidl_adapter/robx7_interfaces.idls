@@ -1,3 +1,4 @@
 /home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:msg/HardwareStatus.idl
 /home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:msg/CustomString.idl
 /home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:srv/SumarDosFlotantes.idl
+/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:srv/CheckSystem.idl

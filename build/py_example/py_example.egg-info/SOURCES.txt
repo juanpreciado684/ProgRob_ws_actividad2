@@ -9,6 +9,9 @@ setup.py
 ../../build/py_example/py_example.egg-info/top_level.txt
 ../../build/py_example/py_example.egg-info/zip-safe
 py_example/__init__.py
+py_example/hardware_emulator.py
+py_example/monitor_node.py
+py_example/operator_node.py
 py_example/py_publisher_homework.py
 py_example/py_subscriber_homework.py
 py_example/test_node.py

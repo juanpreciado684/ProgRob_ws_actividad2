@@ -5,12 +5,14 @@
   "idl_tuples": [
     "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:msg/HardwareStatus.idl",
     "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:msg/CustomString.idl",
-    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:srv/SumarDosFlotantes.idl"
+    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:srv/SumarDosFlotantes.idl",
+    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces:srv/CheckSystem.idl"
   ],
   "ros_interface_files": [
     "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/msg/HardwareStatus.idl",
     "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/msg/CustomString.idl",
-    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/srv/SumarDosFlotantes.idl"
+    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/srv/SumarDosFlotantes.idl",
+    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/srv/CheckSystem.idl"
   ],
   "target_dependencies": [
     "/opt/ros/humble/share/rosidl_generator_rs/cmake/../../../lib/rosidl_generator_rs/rosidl_generator_rs",
@@ -28,9 +30,11 @@
     "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/msg/HardwareStatus.idl",
     "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/msg/CustomString.idl",
     "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/srv/SumarDosFlotantes.idl",
+    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/srv/CheckSystem.idl",
     "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/msg/HardwareStatus.idl",
     "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/msg/CustomString.idl",
-    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/srv/SumarDosFlotantes.idl"
+    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/srv/SumarDosFlotantes.idl",
+    "/home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_adapter/robx7_interfaces/srv/CheckSystem.idl"
   ],
   "package_version": "0.0.0"
 }

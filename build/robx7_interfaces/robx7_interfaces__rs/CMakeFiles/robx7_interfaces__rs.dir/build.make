@@ -89,9 +89,11 @@ rosidl_generator_rs/robx7_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosi
 rosidl_generator_rs/robx7_interfaces/rust/src/lib.rs: rosidl_adapter/robx7_interfaces/msg/HardwareStatus.idl
 rosidl_generator_rs/robx7_interfaces/rust/src/lib.rs: rosidl_adapter/robx7_interfaces/msg/CustomString.idl
 rosidl_generator_rs/robx7_interfaces/rust/src/lib.rs: rosidl_adapter/robx7_interfaces/srv/SumarDosFlotantes.idl
+rosidl_generator_rs/robx7_interfaces/rust/src/lib.rs: rosidl_adapter/robx7_interfaces/srv/CheckSystem.idl
 rosidl_generator_rs/robx7_interfaces/rust/src/lib.rs: rosidl_adapter/robx7_interfaces/msg/HardwareStatus.idl
 rosidl_generator_rs/robx7_interfaces/rust/src/lib.rs: rosidl_adapter/robx7_interfaces/msg/CustomString.idl
 rosidl_generator_rs/robx7_interfaces/rust/src/lib.rs: rosidl_adapter/robx7_interfaces/srv/SumarDosFlotantes.idl
+rosidl_generator_rs/robx7_interfaces/rust/src/lib.rs: rosidl_adapter/robx7_interfaces/srv/CheckSystem.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/juan-pablo/ros2_ws/build/robx7_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Rust code for ROS interfaces"
 	cd /home/juan-pablo/ros2_ws/build/robx7_interfaces/robx7_interfaces__rs && /usr/bin/python3 /opt/ros/humble/share/rosidl_generator_rs/cmake/../../../lib/rosidl_generator_rs/rosidl_generator_rs --generator-arguments-file /home/juan-pablo/ros2_ws/build/robx7_interfaces/rosidl_generator_rs__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
 

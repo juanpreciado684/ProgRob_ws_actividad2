@@ -7,8 +7,8 @@
             },
             "includePath": [
                 "/opt/ros/humble/include/**",
-                "/home/angel/ProgRob_ws/src/cpp_example/include/**",
-                "/home/angel/ProgRob_ws/install/robx7_interfaces/include/**",
+                "/home/juanpablo/ros2_ws/src/cpp_example/include/**",
+                "/home/juanpablo/ros2_ws/install/robx7_interfaces/include/**",
                 "/usr/include/**"
             ],
             "name": "ros2",

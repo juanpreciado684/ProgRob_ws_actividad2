@@ -1,1 +1,2 @@
 # generated from colcon_core/shell/template/command_prefix.sh.em
+. "/home/juan-pablo/ros2_ws/install/robx7_interfaces/share/robx7_interfaces/package.sh"

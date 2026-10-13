@@ -4,12 +4,12 @@
   <name>py_example</name>
   <version>0.0.0</version>
   <description>TODO: Package description</description>
-  <maintainer email="angelignacio7991@gmail.com">angel</maintainer>
+  <maintainer email="juan-pablo@email.com">juan-pablo</maintainer>
   <license>TODO: License declaration</license>
 
   <exec_depend>rclpy</exec_depend>
   <exec_depend>std_msgs</exec_depend>
-
+  <exec_depend>robx7_interfaces</exec_depend>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>

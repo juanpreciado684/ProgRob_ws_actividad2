@@ -1,0 +1,16 @@
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/urdf/robx7.urdf
+/home/juan-pablo/ros2_ws/install/robx7_description/share/ament_index/resource_index/package_run_dependencies/robx7_description
+/home/juan-pablo/ros2_ws/install/robx7_description/share/ament_index/resource_index/parent_prefix_path/robx7_description
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/environment/ament_prefix_path.sh
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/environment/ament_prefix_path.dsv
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/environment/path.sh
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/environment/path.dsv
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/local_setup.bash
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/local_setup.sh
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/local_setup.zsh
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/local_setup.dsv
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/package.dsv
+/home/juan-pablo/ros2_ws/install/robx7_description/share/ament_index/resource_index/packages/robx7_description
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/cmake/robx7_descriptionConfig.cmake
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/cmake/robx7_descriptionConfig-version.cmake
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/package.xml
