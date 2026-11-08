@@ -1,0 +1,27 @@
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found robx7_description: 0.0.0 (/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/juan-pablo/ros2_ws/build/robx7_bringup
+-- Install configuration: ""
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/launch
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/launch/hardware_system.launch.py
+-- Installing: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/launch/robx7_gazebo.launch.xml
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/launch/test.launch.xml
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/launch/test.launch.py
+-- Installing: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/ament_index/resource_index/package_run_dependencies/robx7_bringup
+-- Installing: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/ament_index/resource_index/parent_prefix_path/robx7_bringup
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/environment/ament_prefix_path.sh
+-- Installing: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/environment/path.sh
+-- Installing: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/environment/path.dsv
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/local_setup.bash
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/local_setup.sh
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/local_setup.zsh
+-- Installing: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/local_setup.dsv
+-- Installing: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/package.dsv
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/ament_index/resource_index/packages/robx7_bringup
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/cmake/robx7_bringupConfig.cmake
+-- Up-to-date: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/cmake/robx7_bringupConfig-version.cmake
+-- Installing: /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/package.xml

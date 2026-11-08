@@ -1,4 +1,13 @@
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/urdf/robx7_arm.xacro
 /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/urdf/robx7.urdf
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/urdf/robx7.urdf.xacro
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/urdf/common_properties.xacro
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/urdf/robx7_gripper.xacro
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/urdf/joystick.urdf
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/urdf/robx7_gazebo.xacro
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/rviz/robx7_config.rviz
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/launch/robx7_display.launch.xml
+/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/config/robx7_gazebo_config.yaml
 /home/juan-pablo/ros2_ws/install/robx7_description/share/ament_index/resource_index/package_run_dependencies/robx7_description
 /home/juan-pablo/ros2_ws/install/robx7_description/share/ament_index/resource_index/parent_prefix_path/robx7_description
 /home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/environment/ament_prefix_path.sh

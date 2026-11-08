@@ -1,0 +1,1 @@
+/home/juan-pablo/ros2_ws/build/spider_description/ament_cmake_core/spider_descriptionConfig-version.cmake

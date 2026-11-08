@@ -295,6 +295,9 @@ robx7_bringup_IS_TOP_LEVEL:STATIC=ON
 //Value Computed by CMake
 robx7_bringup_SOURCE_DIR:STATIC=/home/juan-pablo/ros2_ws/src/robx7_bringup
 
+//The directory containing a CMake configuration file for robx7_description.
+robx7_description_DIR:PATH=/home/juan-pablo/ros2_ws/install/robx7_description/share/robx7_description/cmake
+
 
 ########################
 # INTERNAL cache entries

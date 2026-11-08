@@ -1,0 +1,42 @@
+[0.010s] Invoking command in '/home/juan-pablo/ros2_ws/build/spider_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/py_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble /usr/bin/cmake /home/juan-pablo/ros2_ws/src/spider_description -DCMAKE_INSTALL_PREFIX=/home/juan-pablo/ros2_ws/install/spider_description
+[3.333s] -- The C compiler identification is GNU 11.4.0
+[3.596s] -- The CXX compiler identification is GNU 11.4.0
+[3.615s] -- Detecting C compiler ABI info
+[4.071s] -- Detecting C compiler ABI info - done
+[4.080s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.081s] -- Detecting C compile features
+[4.082s] -- Detecting C compile features - done
+[4.085s] -- Detecting CXX compiler ABI info
+[4.400s] -- Detecting CXX compiler ABI info - done
+[4.409s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.409s] -- Detecting CXX compile features
+[4.410s] -- Detecting CXX compile features - done
+[4.416s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.584s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.676s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.762s] -- Added test 'lint_cmake' to check CMake code style
+[4.764s] -- Added test 'xmllint' to check XML markup files
+[4.765s] -- Configuring done
+[4.768s] -- Generating done
+[4.770s] -- Build files have been written to: /home/juan-pablo/ros2_ws/build/spider_description
+[4.774s] Invoked command in '/home/juan-pablo/ros2_ws/build/spider_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/py_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble /usr/bin/cmake /home/juan-pablo/ros2_ws/src/spider_description -DCMAKE_INSTALL_PREFIX=/home/juan-pablo/ros2_ws/install/spider_description
+[4.776s] Invoking command in '/home/juan-pablo/ros2_ws/build/spider_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/py_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/spider_description -- -j16 -l16
+[4.814s] Invoked command in '/home/juan-pablo/ros2_ws/build/spider_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/py_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble /usr/bin/cmake --build /home/juan-pablo/ros2_ws/build/spider_description -- -j16 -l16
+[4.823s] Invoking command in '/home/juan-pablo/ros2_ws/build/spider_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/py_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble /usr/bin/cmake --install /home/juan-pablo/ros2_ws/build/spider_description
+[4.830s] -- Install configuration: ""
+[4.831s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/ament_index/resource_index/package_run_dependencies/spider_description
+[4.831s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/ament_index/resource_index/parent_prefix_path/spider_description
+[4.831s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/spider_description/environment/ament_prefix_path.sh
+[4.831s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/spider_description/environment/ament_prefix_path.dsv
+[4.832s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/spider_description/environment/path.sh
+[4.832s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/spider_description/environment/path.dsv
+[4.832s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/spider_description/local_setup.bash
+[4.832s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/spider_description/local_setup.sh
+[4.832s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/spider_description/local_setup.zsh
+[4.832s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/spider_description/local_setup.dsv
+[4.832s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/spider_description/package.dsv
+[4.832s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/ament_index/resource_index/packages/spider_description
+[4.832s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/spider_description/cmake/spider_descriptionConfig.cmake
+[4.832s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/spider_description/cmake/spider_descriptionConfig-version.cmake
+[4.833s] -- Installing: /home/juan-pablo/ros2_ws/install/spider_description/share/spider_description/package.xml
+[4.835s] Invoked command in '/home/juan-pablo/ros2_ws/build/spider_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/juan-pablo/ros2_ws/install/py_example:/home/juan-pablo/ros2_ws/install/python_example:/opt/ros/humble /usr/bin/cmake --install /home/juan-pablo/ros2_ws/build/spider_description

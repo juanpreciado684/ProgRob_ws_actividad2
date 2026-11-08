@@ -8,4 +8,5 @@ robx7_interfaces/msg/__init__.py
 robx7_interfaces/msg/_custom_string.py
 robx7_interfaces/msg/_hardware_status.py
 robx7_interfaces/srv/__init__.py
+robx7_interfaces/srv/_check_system.py
 robx7_interfaces/srv/_sumar_dos_flotantes.py

@@ -1,4 +1,5 @@
 /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/launch/hardware_system.launch.py
+/home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/launch/robx7_gazebo.launch.xml
 /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/launch/test.launch.xml
 /home/juan-pablo/ros2_ws/install/robx7_bringup/share/robx7_bringup/launch/test.launch.py
 /home/juan-pablo/ros2_ws/install/robx7_bringup/share/ament_index/resource_index/package_run_dependencies/robx7_bringup

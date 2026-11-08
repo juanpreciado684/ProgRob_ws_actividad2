@@ -43,7 +43,12 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/robx7_description" TYPE DIRECTORY FILES "/home/juan-pablo/ros2_ws/src/robx7_description/urdf")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/robx7_description" TYPE DIRECTORY FILES
+    "/home/juan-pablo/ros2_ws/src/robx7_description/urdf"
+    "/home/juan-pablo/ros2_ws/src/robx7_description/rviz"
+    "/home/juan-pablo/ros2_ws/src/robx7_description/launch"
+    "/home/juan-pablo/ros2_ws/src/robx7_description/config"
+    )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
