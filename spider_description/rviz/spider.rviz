@@ -1,0 +1,107 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Property Tree Widget:
+      Expanded:
+        - /Global Options1
+        - /Estado FSM1
+      Splitter Ratio: 0.5
+    Tree Height: 400
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 12
+      Offset:
+        X: 2.5
+        Y: 0
+        Z: 0
+      Color: 160; 160; 164
+    - Class: rviz_default_plugins/RobotModel
+      Name: Robot (arana)
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+        Depth: 1
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+      Alpha: 1
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: true
+      Show Names: false
+      Show Axes: true
+      Marker Scale: 0.5
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Objetos detectados
+      Enabled: true
+      Topic:
+        Value: /detected_objects_markers
+        Depth: 5
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/Marker
+      Name: Estado FSM
+      Enabled: true
+      Topic:
+        Value: /fsm_state_marker
+        Depth: 5
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/Map
+      Name: Mapa de ocupacion (inflado)
+      Enabled: true
+      Alpha: 0.35
+      Color Scheme: costmap
+      Topic:
+        Value: /occupancy_grid
+        Depth: 1
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/Path
+      Name: Ruta A* planeada
+      Enabled: true
+      Color: 255; 140; 0
+      Line Style: Billboards
+      Line Width: 0.06
+      Alpha: 1
+      Topic:
+        Value: /planned_path
+        Depth: 1
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/Image
+      Name: Camara cenital (debug)
+      Enabled: true
+      Topic:
+        Value: /perception/debug_image
+        Depth: 5
+        Reliability Policy: Reliable
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: odom
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: Current View
+      Target Frame: odom
+      Distance: 11
+      Focal Point:
+        X: 2.5
+        Y: 0
+        Z: 0
+      Pitch: 1.0
+      Yaw: 3.14
+    Saved: ~
+Window Geometry:
+  Displays:
+    collapsed: false
+  Height: 900
+  Width: 1500
